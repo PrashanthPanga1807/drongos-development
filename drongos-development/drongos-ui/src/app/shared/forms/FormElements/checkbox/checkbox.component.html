@@ -1,0 +1,30 @@
+<div class="form-check"
+  [ngStyle]="{
+    'font-size': data[0].fntSz ? data[0].fntSz + 'px' : 'inherit',
+    'font-weight': data[0].fntWt || 'normal',
+    'font-style': data[0].fntStl || 'normal',
+    'font-family': data[0].fntFam || 'inherit'
+  }">
+  
+  <!-- Checkbox Input -->
+  <input
+    class="form-check-input"
+    type="checkbox"
+    [id]="'checkbox-' + data[0].text"
+    [(ngModel)]="data[0].chkd"
+    [disabled]="data[0].state === 'disabled'"
+  />
+
+  <!-- Checkbox Label -->
+  <label
+    class="form-check-label"
+    [for]="'checkbox-' + data[0].text"
+    [ngStyle]="{
+      'font-size': data[0].fntSz ? data[0].fntSz + 'px' : 'inherit',
+      'font-weight': data[0].fntWt || 'normal',
+      'font-style': data[0].fntStl || 'normal',
+      'font-family': data[0].fntFam || 'inherit'
+    }">
+    {{ data[0].text }} <!-- Display the editable text -->
+  </label>
+</div>

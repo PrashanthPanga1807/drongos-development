@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "@angular/cli": "^20.2.1"
+  },
+  "dependencies": {
+    "@angular/common": "^20.2.2",
+    "@angular/compiler": "^20.2.2",
+    "@angular/core": "^20.2.2",
+    "@angular/platform-browser": "^20.2.2",
+    "@angular/platform-browser-dynamic": "^20.2.2",
+    "@angular/router": "^20.2.2"
+  }
+}

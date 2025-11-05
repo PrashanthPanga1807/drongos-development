@@ -1,0 +1,59 @@
+<div
+  class="viewport p-3 text-not-selectable mt-3"
+  style="max-height: 80vh; overflow-y: auto"
+  (click)="onViewportClick($event)"
+>
+  <div
+    *ngFor="let row of grid; let rowIndex = index"
+    class="row mb-3 flex-nowrap"
+    [ngClass]="{ 'selected-row': selectedRowIndexes.includes(rowIndex) }"
+    (click)="toggleSelection(rowIndex, 'row')"
+  >
+    <div
+      *ngFor="let field of row; let colIndex = index"
+      class="col"
+      [ngClass]="{
+        'selected-col':
+          selectedRowIndexes.includes(rowIndex) &&
+          selectedColIndexes.includes(colIndex),
+        'dotted-border':
+          field.type === 'empty' || field.type || field.type === 'merged',
+        'merged-col': field.type === 'merged',
+        'align-left': field.alignment === 'left',
+        'align-center': field.alignment === 'center',
+        'align-right': field.alignment === 'right'
+      }"
+      [ngStyle]="{
+        width: field.width + '%',
+        'border-color': field.borderClr || 'black',
+        'background-color': field.bgClr || 'transparent',
+        flex: '0 0 ' + field.width + '%'
+      }"
+      [style.height]="field.height + '%'"
+      (mouseup)="mouseUp($event, rowIndex, colIndex, field.height, field.width)"
+      (click)="toggleColumnSelection(rowIndex, colIndex, $event)"
+      highlightOnHover
+      defaultColor="gray"
+    >
+      <ng-container #dynamicComponentContainer></ng-container>
+    </div>
+  </div>
+</div>
+
+<div>
+  <div class="d-flex justify-content-between align-items-center">
+    <div>
+      <input
+        type="number"
+        [(ngModel)]="layoutindex"
+        placeholder="Enter index"
+        min="0"
+        class="form-control d-inline-block w-auto me-2"
+      />
+      <button class="btn btn-primary" (click)="add()">Load Grid</button>
+    </div>
+    <button class="btn btn-primary" (click)="addToDraft()">
+      Add to draft
+    </button>
+  </div>
+</div>

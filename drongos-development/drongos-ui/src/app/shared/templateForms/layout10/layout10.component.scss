@@ -1,0 +1,15 @@
+.form-control {
+  border: none; 
+  border-bottom: 2px solid #ccc; 
+  border-radius: 0; 
+}
+
+.form-control:focus {
+  outline: none; 
+  border-bottom-color: #007bff; 
+  box-shadow: none; 
+}
+
+.is-invalid {
+  background-image: none !important; 
+}

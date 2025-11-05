@@ -1,0 +1,5 @@
+export const environment = {
+    production: false,
+    googleAiApiKey:  'AIzaSyC9T8YkT2rCnMdLE1jG_Jk9v0nq8ujbTHs'
+    //googleAiApiKey:'AIzaSyB1rRqxv8SljvBP3nvZEASpVwWZ9DFUDA4'
+  };

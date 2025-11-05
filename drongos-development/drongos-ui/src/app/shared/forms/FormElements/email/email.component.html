@@ -1,0 +1,49 @@
+<div class="input-group" 
+  [ngStyle]="{
+    'font-size': data[0].fntSz ? data[0].fntSz + 'px' : 'initial',  
+    'font-weight': data[0].fntWt || '400',  
+    'font-style': data[0].fntStl || 'normal',
+    'font-family': data[0].fntFam || 'inherit'
+  }">
+  
+  <span class="input-group-text" *ngIf="data[0].icon">
+    <i [class]="data[0].icon"></i>
+  </span>
+
+   <input 
+    id="email" 
+    name="email" 
+    type="email" 
+    class="form-control"
+    [ngClass]="data[0].Size"
+    [placeholder]="data[0].plchldr" 
+    [required]="data[0].req"
+  >
+</div>
+
+
+
+<!-- <div class="input-group" 
+  [ngStyle]="{
+    'font-size': data[0].fontSize ? data[0].fontSize + 'px' : 'initial',  
+    'font-weight': data[0].fontWeight || '400',  
+    'font-style': data[0].fontStyle || 'normal',
+    'font-family': data[0].fontFamily || 'inherit'
+  }">
+  
+  <span class="input-group-text">
+    <i class="fas fa-envelope"></i>
+  </span>
+
+  <input 
+    id="email" 
+    name="email" 
+    type="email" 
+    class="form-control"
+    [placeholder]="data[0].placeholder" 
+    [required]="data[0].required"
+    [ngStyle]="{
+      'border': ''  
+    }"
+  >
+</div> -->

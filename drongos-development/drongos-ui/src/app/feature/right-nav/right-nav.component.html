@@ -1,0 +1,1051 @@
+<div
+  class="mt-2"
+  *ngFor="let element of navProperties"
+  (input)="onValueChange(element)"
+  (change)="onValueChange(element)"
+>
+  <!-- Alignment -->
+  <div
+    class="p-3 border rounded shadow-sm bg-light mb-3"
+    *ngIf="
+      element.type === 'input' ||
+      element.type === 'email' ||
+      element.type === 'date' ||
+      element.type === 'label' ||
+      element.type === 'radio' ||
+      element.type === 'dropdown' ||
+      element.type === 'checkbox' ||
+      element.type === 'textarea' ||
+      element.type === 'button' ||
+      element.type === 'range'
+    "
+  >
+    <div class="d-flex">
+      <label class="form-label me-3">Alignment:</label>
+      <div class="icon-container">
+        <i class="fas fa-align-left me-3" (click)="emitAlignment('left')"></i>
+        <i
+          class="fas fa-align-center me-3"
+          (click)="emitAlignment('center')"
+        ></i>
+        <i class="fas fa-align-right" (click)="emitAlignment('right')"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-body">
+      <div class="row text-center">
+        <span
+          class="form-element d-flex flex-column align-items-center"
+          *ngIf="element.type === 'rightnavbutton'"
+          (click)="dispatchAction(element.action)"
+        >
+          <i [class]="element.icon"></i>
+          <span class="text-muted text-center text-not-selectable">{{
+            element.lbl
+          }}</span>
+        </span>
+      </div>
+    </div>
+
+    <!--Text Input-->
+    <div
+      class="p-3 border rounded shadow-sm bg-light"
+      *ngIf="element.type === 'input'"
+      (click)="dispatchAction(element.action)"
+    >
+      <div class="d-flex align-items-center mb-3">
+        <span class="me-2 fw-bold text-muted">W:</span>
+        <input
+          type="number"
+          class="form-control form-control-sm me-4"
+          [(ngModel)]="element.wdt"
+          placeholder="Width"
+        />
+
+        <span class="me-2 fw-bold text-muted">H:</span>
+        <input
+          type="number"
+          class="form-control form-control-sm"
+          [(ngModel)]="element.ht"
+          placeholder="Height"
+        />
+      </div>
+
+      <div class="mb-3">
+        <input
+          type="text"
+          class="form-control form-control-sm"
+          [(ngModel)]="element.plchldr"
+          placeholder="Enter Placeholder Text"
+        />
+      </div>
+
+      <div class="d-flex align-items-center mb-2">
+        <select
+          class="form-select form-select-sm me-3"
+          style="max-width: 150px"
+          [(ngModel)]="element.inputType"
+        >
+          <option *ngFor="let type of inputTypes" [value]="type">
+            {{ type }}
+          </option>
+        </select>
+
+        <div class="d-flex align-items-center">
+          <span class="me-2 fw-bold text-muted">Border:</span>
+          <input
+            type="color"
+            class="form-control form-control-color me-4 p-0"
+            [(ngModel)]="element.brdrClr"
+          />
+        </div>
+      </div>
+
+      <ng-container
+        *ngTemplateOutlet="
+          formFieldSizeTemplate;
+          context: { label: 'Input Box Size', element: element }
+        "
+      ></ng-container>
+
+      <div class="mb-3">
+        <label for="fontSize" class="form-label">Font Size:</label>
+        <input
+          id="fontSize"
+          type="number"
+          class="form-control"
+          [(ngModel)]="element.fntSz"
+        />
+
+        <label for="fontWeight" class="form-label">Font Weight:</label>
+        <select id="fontWeight" class="form-select" [(ngModel)]="element.fntWt">
+          <option *ngFor="let weight of fontWeights" [value]="weight">
+            {{ weight }}
+          </option>
+        </select>
+
+        <label for="fontStyle" class="form-label">Font Style:</label>
+        <select id="fontStyle" class="form-select" [(ngModel)]="element.fntStl">
+          <option *ngFor="let style of fontStyles" [value]="style">
+            {{ style }}
+          </option>
+        </select>
+
+        <label for="fontFamily" class="form-label">Font Family:</label>
+        <select
+          id="fontFamily"
+          class="form-select"
+          [(ngModel)]="element.fntFam"
+        >
+          <option *ngFor="let family of fontFamilies" [value]="family">
+            {{ family }}
+          </option>
+        </select>
+      </div>
+
+      <label for="icon" class="form-label">Icon:</label>
+      <input
+        id="icon"
+        type="text"
+        class="form-control"
+        [(ngModel)]="element.icon"
+        placeholder="Enter icon class name (e.g., 'fa fa-user')"
+      />
+
+      <div class="form-check mt-3">
+        <input
+          id="required"
+          type="checkbox"
+          class="form-check-input"
+          [(ngModel)]="element.req"
+        />
+        <label for="required" class="form-check-label">Required</label>
+      </div>
+    </div>
+
+    <!-- Email -->
+    <div
+      *ngIf="element.type === 'email'"
+      class="p-3 border rounded shadow-sm bg-light"
+      (click)="dispatchAction(element.action)"
+    >
+      <div class="mb-3">
+        <label for="placeholder" class="form-label">Placeholder:</label>
+        <input
+          id="placeholder"
+          type="text"
+          class="form-control form-control-sm"
+          [(ngModel)]="element.plchldr"
+          placeholder="Enter Placeholder Text"
+        />
+      </div>
+
+      <ng-container
+        *ngTemplateOutlet="
+          formFieldSizeTemplate;
+          context: { label: 'Email Size', element: element }
+        "
+      ></ng-container>
+      <div class="mb-3">
+        <label for="fontSize" class="form-label">Font Size:</label>
+        <input
+          id="fontSize"
+          type="number"
+          class="form-control"
+          [(ngModel)]="element.fntSz"
+        />
+
+        <label for="fontWeight" class="form-label">Font Weight:</label>
+        <select id="fontWeight" class="form-select" [(ngModel)]="element.fntWt">
+          <option *ngFor="let weight of fontWeights" [value]="weight">
+            {{ weight }}
+          </option>
+        </select>
+
+        <label for="fontStyle" class="form-label">Font Style:</label>
+        <select id="fontStyle" class="form-select" [(ngModel)]="element.fntStl">
+          <option *ngFor="let style of fontStyles" [value]="style">
+            {{ style }}
+          </option>
+        </select>
+
+        <label for="fontFamily" class="form-label">Font Family:</label>
+        <select
+          id="fontFamily"
+          class="form-select"
+          [(ngModel)]="element.fntFam"
+        >
+          <option *ngFor="let family of fontFamilies" [value]="family">
+            {{ family }}
+          </option>
+        </select>
+
+        <!-- <label for="icon" class="form-label">Icon:</label>
+  <input id="icon" type="text" class="form-control" [(ngModel)]="element.icon"
+    placeholder="Enter icon class name (e.g., 'fa fa-user')" /> -->
+
+        <label for="icon" class="form-label">Icon:</label>
+        <select id="icon" class="form-control" [(ngModel)]="element.icon">
+          <option value="fas fa-envelope">Email Icon (fas fa-envelope)</option>
+          <option value="">None</option>
+        </select>
+      </div>
+
+      <!-- Validation Controls -->
+      <div class="mb-3">
+        <div class="form-check mt-3">
+          <input
+            id="required"
+            type="checkbox"
+            class="form-check-input"
+            [(ngModel)]="element.req"
+          />
+          <label for="required" class="form-check-label">Required</label>
+        </div>
+
+        <label for="minLength" class="form-label">Minimum Length:</label>
+        <input
+          id="minLength"
+          type="number"
+          class="form-control"
+          [(ngModel)]="element.minL"
+        />
+
+        <label for="maxLength" class="form-label">Maximum Length:</label>
+        <input
+          id="maxLength"
+          type="number"
+          class="form-control"
+          [(ngModel)]="element.maxL"
+        />
+
+        <label for="pattern" class="form-label">Pattern:</label>
+        <input
+          id="pattern"
+          type="text"
+          class="form-control"
+          [(ngModel)]="element.ptrn"
+          placeholder="Regex pattern"
+        />
+      </div>
+    </div>
+
+    <!--date-->
+    <div
+      *ngIf="element.type === 'date'"
+      class="p-3 border rounded shadow-sm bg-light"
+    >
+      <div class="mb-3">
+        <ng-container
+          *ngTemplateOutlet="
+            formFieldSizeTemplate;
+            context: { label: 'Date Field Size', element: element }
+          "
+        ></ng-container>
+
+        <label for="datePicker" class="form-label">Select Date:</label>
+        <input
+          type="date"
+          class="form-control"
+          id="datePicker"
+          [(ngModel)]="element.slctdDate"
+          [min]="element.minD"
+          [max]="element.maxD"
+          (change)="dispatchAction(element.action)"
+        />
+
+        <label for="minDate" class="form-label">Min Date:</label>
+        <input
+          type="date"
+          class="form-control"
+          id="minDate"
+          [(ngModel)]="element.min"
+        />
+
+        <label for="maxDate" class="form-label">Max Date:</label>
+        <input
+          type="date"
+          class="form-control"
+          id="maxDate"
+          [(ngModel)]="element.maxD"
+        />
+
+        <div class="form-check mt-3">
+          <input
+            id="required"
+            type="checkbox"
+            class="form-check-input"
+            [(ngModel)]="element.req"
+          />
+          <label for="required" class="form-check-label">Required</label>
+        </div>
+      </div>
+    </div>
+
+    <!--Label-->
+    <div
+      *ngIf="element.type === 'label'"
+      class="p-3 border rounded shadow-sm bg-light"
+    >
+      <div class="mb-3">
+        <label for="labelText" class="form-label">Label Text:</label>
+        <input
+          type="text"
+          id="labelText"
+          class="form-control"
+          [(ngModel)]="element.lbl"
+        />
+      </div>
+
+      <div class="mb-3">
+        <label for="labelColor" class="form-label">Color:</label>
+        <input
+          type="color"
+          id="labelColor"
+          class="form-control"
+          [(ngModel)]="element.clr"
+        />
+      </div>
+
+      <div class="mb-3">
+        <label for="labelFontSize" class="form-label">Font Size:</label>
+        <input
+          type="number"
+          id="labelFontSize"
+          class="form-control"
+          [(ngModel)]="element.fntSz"
+          min="0"
+        />
+        <label for="labelFontWeight" class="form-label">Font Weight:</label>
+        <select
+          id="labelFontWeight"
+          class="form-select"
+          [(ngModel)]="element.fntWt"
+        >
+          <option *ngFor="let weight of fontWeights" [value]="weight">
+            {{ weight }}
+          </option>
+        </select>
+
+        <label for="labelFontStyle" class="form-label">Font Style:</label>
+        <select
+          id="labelFontStyle"
+          class="form-select"
+          [(ngModel)]="element.fntStl"
+        >
+          <option *ngFor="let style of fontStyles" [value]="style">
+            {{ style }}
+          </option>
+        </select>
+
+        <label for="labelFontFamily" class="form-label">Font Family:</label>
+        <select
+          id="labelFontFamily"
+          class="form-select"
+          [(ngModel)]="element.fntFam"
+        >
+          <option *ngFor="let family of fontFamilies" [value]="family">
+            {{ family }}
+          </option>
+        </select>
+      </div>
+    </div>
+
+    <!--Radio-->
+    <div
+      *ngIf="element.type === 'radio'"
+      class="p-3 border rounded shadow-sm bg-light"
+    >
+      <div class="mb-3">
+        <label for="radioState-{{ element.lbl }}" class="form-label"
+          >State:</label
+        >
+        <select
+          id="radioState-{{ element.lbl }}"
+          class="form-select"
+          [(ngModel)]="element.state"
+        >
+          <option value="enabled">Enabled</option>
+          <option value="disabled">Disabled</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label for="updateRadioText-{{ element.lbl }}" class="form-label"
+          >Update Text:</label
+        >
+        <input
+          type="text"
+          id="updateRadioText-{{ element.lbl }}"
+          class="form-control mb-2"
+          [(ngModel)]="element.text"
+        />
+      </div>
+      <div class="mb-3">
+        <label for="fontSize" class="form-label">Font Size:</label>
+        <input
+          id="fontSize"
+          type="number"
+          class="form-control"
+          [(ngModel)]="element.fntSz"
+        />
+
+        <label for="fontWeight" class="form-label">Font Weight:</label>
+        <select id="fontWeight" class="form-select" [(ngModel)]="element.fntWt">
+          <option *ngFor="let weight of fontWeights" [value]="weight">
+            {{ weight }}
+          </option>
+        </select>
+
+        <label for="fontStyle" class="form-label">Font Style:</label>
+        <select id="fontStyle" class="form-select" [(ngModel)]="element.fntStl">
+          <option *ngFor="let style of fontStyles" [value]="style">
+            {{ style }}
+          </option>
+        </select>
+
+        <label for="fontFamily" class="form-label">Font Family:</label>
+        <select
+          id="fontFamily"
+          class="form-select"
+          [(ngModel)]="element.fntFam"
+        >
+          <option *ngFor="let family of fontFamilies" [value]="family">
+            {{ family }}
+          </option>
+        </select>
+
+        <div class="form-check mt-3">
+          <input
+            id="required"
+            type="checkbox"
+            class="form-check-input"
+            [(ngModel)]="element.req"
+          />
+          <label for="required" class="form-check-label">Required</label>
+        </div>
+      </div>
+    </div>
+
+    <!--Drop down-->
+    <div
+      *ngIf="element.type === 'dropdown'"
+      class="p-3 border rounded shadow-sm bg-light"
+    >
+      <div class="mb-3">
+        <label for="updateTextAreaPlaceholder" class="form-label"
+          >Update Placeholder:</label
+        >
+        <input
+          type="text"
+          id="updateTextAreaPlaceholder"
+          class="form-control mb-2"
+          [(ngModel)]="element.slctdOpt"
+        />
+      </div>
+
+      <div class="mb-3">
+        <div class="d-flex align-items-center">
+          <input
+            type="text"
+            class="form-control me-2"
+            placeholder="Add new option"
+            #newOption
+          />
+          <button
+            class="btn btn-primary"
+            (click)="
+              addDropdownOption(element, newOption.value); newOption.value = ''
+            "
+          >
+            Add
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <div class="d-flex align-items-center">
+          <select class="form-select me-2" [(ngModel)]="element.slctdOpt">
+            <option *ngFor="let option of element.opts" [value]="option">
+              {{ option }}
+            </option>
+          </select>
+          <button
+            class="btn btn-danger"
+            (click)="deleteDropdownOption(element, element.slctdOpt)"
+          >
+            Delete
+          </button>
+        </div>
+      </div>
+
+      <ng-container
+        *ngTemplateOutlet="
+          formFieldSizeTemplate;
+          context: { label: 'Dropdown Size', element: element }
+        "
+      ></ng-container>
+      <div class="form-check mt-3">
+        <input
+          id="required"
+          type="checkbox"
+          class="form-check-input"
+          [(ngModel)]="element.req"
+        />
+        <label for="required" class="form-check-label">Required</label>
+      </div>
+    </div>
+
+    <!--Text area-->
+    <div
+      *ngIf="element.type === 'textarea'"
+      class="p-3 border rounded shadow-sm bg-light"
+    >
+      <div class="mb-3">
+        <label for="updateTextAreaPlaceholder" class="form-label"
+          >Update Placeholder:</label
+        >
+        <input
+          type="text"
+          id="updateTextAreaPlaceholder"
+          class="form-control mb-2"
+          [(ngModel)]="element.plchldr"
+        />
+      </div>
+
+      <div class="mb-3">
+        <label for="textAreaRows" class="form-label">Rows:</label>
+        <input
+          type="number"
+          id="textAreaRows"
+          class="form-control mb-2"
+          [(ngModel)]="element.row"
+        />
+      </div>
+
+      <div class="mb-3">
+        <label for="textAreaCols" class="form-label">Cols:</label>
+        <input
+          type="number"
+          id="textAreaCols"
+          class="form-control mb-2"
+          [(ngModel)]="element.col"
+        />
+      </div>
+
+      <ng-container
+        *ngTemplateOutlet="
+          formFieldSizeTemplate;
+          context: { label: 'TextArea Size', element: element }
+        "
+      ></ng-container>
+
+      <div class="mb-3">
+        <label for="fontSize" class="form-label">Font Size:</label>
+        <input
+          id="fontSize"
+          type="number"
+          class="form-control"
+          [(ngModel)]="element.fntSz"
+        />
+
+        <label for="fontWeight" class="form-label">Font Weight:</label>
+        <select id="fontWeight" class="form-select" [(ngModel)]="element.fntWt">
+          <option *ngFor="let weight of fontWeights" [value]="weight">
+            {{ weight }}
+          </option>
+        </select>
+
+        <label for="fontStyle" class="form-label">Font Style:</label>
+        <select id="fontStyle" class="form-select" [(ngModel)]="element.fntStl">
+          <option *ngFor="let style of fontStyles" [value]="style">
+            {{ style }}
+          </option>
+        </select>
+
+        <label for="fontFamily" class="form-label">Font Family:</label>
+        <select
+          id="fontFamily"
+          class="form-select"
+          [(ngModel)]="element.fntFam"
+        >
+          <option *ngFor="let family of fontFamilies" [value]="family">
+            {{ family }}
+          </option>
+        </select>
+      </div>
+      <div class="form-check mt-3">
+        <input
+          id="required"
+          type="checkbox"
+          class="form-check-input"
+          [(ngModel)]="element.req"
+        />
+        <label for="required" class="form-check-label">Required</label>
+      </div>
+    </div>
+
+    <!--Button-->
+    <div
+      *ngIf="element.type === 'button'"
+      class="p-3 border rounded shadow-sm bg-light"
+    >
+      <div class="mb-3">
+        <label for="label" class="form-label">Label:</label>
+        <input
+          id="label"
+          type="text"
+          class="form-control"
+          [(ngModel)]="element.lbl"
+        />
+
+        <label for="buttonType" class="form-label">Button Type:</label>
+        <select
+          id="buttonType"
+          class="form-select"
+          [(ngModel)]="element.buttonType"
+        >
+          <option value="primary">Primary</option>
+          <option value="secondary">Secondary</option>
+          <option value="success">Success</option>
+          <option value="danger">Danger</option>
+          <option value="warning">Warning</option>
+          <option value="info">Info</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+          <option value="link">Link</option>
+          <option value="outline-primary">Outline Primary</option>
+        </select>
+
+        <ng-container
+          *ngTemplateOutlet="
+            formFieldSizeTemplate;
+            context: { label: 'Button Size', element: element }
+          "
+        ></ng-container>
+
+        <div class="mb-3">
+          <label for="labelColor" class="form-label">Color:</label>
+          <input
+            type="color"
+            id="labelColor"
+            class="form-control"
+            [(ngModel)]="element.clr"
+          />
+        </div>
+
+        <div class="mb-3">
+          <label for="bgColor" class="form-label">Bacground Color:</label>
+          <input
+            type="color"
+            id="bgColor"
+            class="form-control"
+            [(ngModel)]="element.bgClr"
+          />
+        </div>
+
+        <label for="icon" class="form-label">Icon:</label>
+        <input
+          id="icon"
+          type="text"
+          class="form-control"
+          [(ngModel)]="element.icon"
+          placeholder="Enter icon class name (e.g., 'fa fa-user')"
+        />
+
+        <label for="state" class="form-label">State:</label>
+        <select id="state" class="form-select" [(ngModel)]="element.state">
+          <option value="enabled">Enabled</option>
+          <option value="disabled">Disabled</option>
+        </select>
+
+        <div class="form-check mt-3">
+          <input
+            id="required"
+            type="checkbox"
+            class="form-check-input"
+            [(ngModel)]="element.req"
+          />
+          <label for="required" class="form-check-label">Required</label>
+        </div>
+
+        <div class="form-check mt-3">
+          <input
+            id="required"
+            type="checkbox"
+            class="form-check-input"
+            [(ngModel)]="element.buttonStretch"
+          />
+          <label for="required" class="form-check-label">Button Stretch</label>
+        </div>
+      </div>
+    </div>
+
+    <!--range-->
+    <div
+      *ngIf="element.type === 'range'"
+      class="p-3 border rounded shadow-sm bg-light"
+    >
+      <div class="d-flex align-items-center">
+        <div class="me-2">
+          <label for="rangeSliderMin-{{ element.lbl }}" class="form-label"
+            >Min:</label
+          >
+          <input
+            type="number"
+            id="rangeSliderMin-{{ element.lbl }}"
+            class="form-control form-control-sm"
+            [(ngModel)]="element.minVal"
+          />
+        </div>
+
+        <input
+          type="range"
+          id="rangeSlider-{{ element.lbl }}"
+          class="form-range mx-3"
+          [(ngModel)]="element.val"
+          [attr.min]="element.minVal"
+          [attr.max]="element.maxVal"
+          [attr.step]="element.step"
+          [disabled]="element.state === 'disabled'"
+          (input)="dispatchAction(element.action)"
+        />
+
+        <div class="ms-2">
+          <label for="rangeSliderMax-{{ element.lbl }}" class="form-label"
+            >Max:</label
+          >
+          <input
+            type="number"
+            id="rangeSliderMax-{{ element.lbl }}"
+            class="form-control form-control-sm"
+            [(ngModel)]="element.maxVal"
+          />
+        </div>
+      </div>
+      <ng-container
+        *ngTemplateOutlet="
+          formFieldSizeTemplate;
+          context: { label: 'Range Size', element: element }
+        "
+      ></ng-container>
+      <div class="form-check mt-3">
+        <input
+          id="required"
+          type="checkbox"
+          class="form-check-input"
+          [(ngModel)]="element.req"
+        />
+        <label for="required" class="form-check-label">Required</label>
+      </div>
+      <div class="mt-3"></div>
+    </div>
+
+    <!--checkbox-->
+    <div
+      *ngIf="element.type === 'checkbox'"
+      class="p-3 border rounded shadow-sm bg-light"
+    >
+      <div class="mb-3">
+        <label for="checkboxState-{{ element.text }}" class="form-label"
+          >State:</label
+        >
+        <select
+          id="checkboxState-{{ element.text }}"
+          class="form-select"
+          [(ngModel)]="element.state"
+        >
+          <option value="enabled">Enabled</option>
+          <option value="disabled">Disabled</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label for="updateCheckboxText-{{ element.text }}" class="form-label"
+          >Update Text:</label
+        >
+        <input
+          type="text"
+          id="updateCheckboxText-{{ element.text }}"
+          class="form-control mb-2"
+          [(ngModel)]="element.text"
+          placeholder="Example"
+        />
+      </div>
+
+      <div class="mb-3">
+        <label for="fontSize" class="form-label">Font Size:</label>
+        <input
+          id="fontSize"
+          type="number"
+          class="form-control"
+          [(ngModel)]="element.fntSz"
+        />
+
+        <label for="fontWeight" class="form-label">Font Weight:</label>
+        <select id="fontWeight" class="form-select" [(ngModel)]="element.fntWt">
+          <option *ngFor="let weight of fontWeights" [value]="weight">
+            {{ weight }}
+          </option>
+        </select>
+
+        <label for="fontStyle" class="form-label">Font Style:</label>
+        <select id="fontStyle" class="form-select" [(ngModel)]="element.fntStl">
+          <option *ngFor="let style of fontStyles" [value]="style">
+            {{ style }}
+          </option>
+        </select>
+
+        <label for="fontFamily" class="form-label">Font Family:</label>
+        <select
+          id="fontFamily"
+          class="form-select"
+          [(ngModel)]="element.fntFam"
+        >
+          <option *ngFor="let family of fontFamilies" [value]="family">
+            {{ family }}
+          </option>
+        </select>
+
+        <div class="form-check mt-3">
+          <input
+            id="required"
+            type="checkbox"
+            class="form-check-input"
+            [(ngModel)]="element.req"
+          />
+          <label for="required" class="form-check-label">Required</label>
+        </div>
+
+        <div class="mt-3">
+          <label class="form-label">Checked State:</label>
+          <div class="d-flex">
+            <div class="form-check me-2 me-md-4">
+              <input
+                type="radio"
+                id="radioChecked"
+                name="checkedState"
+                [(ngModel)]="element.chkd"
+                [value]="true"
+                class="form-check-input"
+              />
+              <label for="radioChecked" class="form-check-label">Checked</label>
+            </div>
+            <div class="form-check me-2 me-md-4">
+              <input
+                type="radio"
+                id="radioUnchecked"
+                name="checkedState"
+                [(ngModel)]="element.chkd"
+                [value]="false"
+                class="form-check-input"
+              />
+              <label for="radioUnchecked" class="form-check-label"
+                >Unchecked</label
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--cell Properties-->
+    <div
+      *ngIf="element.type === 'empty' || element.type === 'merged'"
+      class="p-3 border rounded shadow-sm bg-light"
+    >
+      <div class="mb-3">
+        <label for="bgColor" class="form-label">Bacground Color:</label>
+        <input
+          type="color"
+          id="bgColor"
+          class="form-control"
+          [(ngModel)]="element.bgClr"
+        />
+      </div>
+
+      <div class="mb-3">
+        <label for="bgColor" class="form-label">Border Color:</label>
+        <input
+          type="color"
+          id="bgColor"
+          class="form-control"
+          [(ngModel)]="element.borderClr"
+        />
+      </div>
+
+      <div class="d-flex align-items-center mb-3">
+        <span class="me-2 fw-bold text-muted">W:</span>
+        <input
+          type="number"
+          class="form-control form-control-sm me-4"
+          [(ngModel)]="element.width"
+          placeholder="Width"
+        />
+
+        <span class="me-2 fw-bold text-muted">H:</span>
+        <input
+          type="number"
+          class="form-control form-control-sm"
+          [(ngModel)]="element.height"
+          placeholder="Height"
+        />
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap sizes -->
+  <ng-template
+    #formFieldSizeTemplate
+    let-labelText="label"
+    let-element="element"
+  >
+    <div class="form-check m-0 p-0">
+      <label>{{ labelText }} &nbsp;&nbsp;</label>
+
+      <div class="form-check form-check-inline">
+        <input
+          id="default-size"
+          type="radio"
+          class="form-check-input"
+          name="formSize"
+          [(ngModel)]="element.Size"
+          [value]="element.type === 'button' ? 'btn' : 'form-control'"
+        />
+        <label for="default-size" class="form-check-label">Default</label>
+      </div>
+
+      <div class="form-check form-check-inline">
+        <input
+          id="large-size"
+          type="radio"
+          class="form-check-input"
+          name="formSize"
+          [(ngModel)]="element.Size"
+          [value]="element.type === 'button' ? 'btn-lg' : 'form-control-lg'"
+        />
+        <label for="large-size" class="form-check-label">Large</label>
+      </div>
+
+      <div class="form-check form-check-inline">
+        <input
+          id="small-size"
+          type="radio"
+          class="form-check-input"
+          name="formSize"
+          [(ngModel)]="element.Size"
+          [value]="element.type === 'button' ? 'btn-sm' : 'form-control-sm'"
+        />
+        <label for="small-size" class="form-check-label">Small</label>
+      </div>
+    </div>
+  </ng-template>
+</div>
+
+<!--Js selection-->
+<div
+  *ngIf="drongosData"
+  class="p-3 mt-3 border rounded shadow-sm bg-light"
+  (change)="onFrameworkChange(drongosData)"
+>
+  <div class="form-group mb-3">
+    <h6>Select Framework:</h6>
+    <div class="d-flex flex-wrap">
+      <div class="form-check me-3" *ngFor="let option of drongosData.options">
+        <input
+          class="form-check-input"
+          type="radio"
+          [value]="option.value"
+          [(ngModel)]="drongosData.selectedFramework"
+        />
+        <label class="form-check-label ms-1">
+          {{ option.label }}
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- CSS Framework selection -->
+  <div *ngIf="drongosData.selectedFramework" class="form-group mb-3">
+    <h6>Select CSS Framework:</h6>
+    <select
+      class="form-select w-auto"
+      [(ngModel)]="drongosData.selectedCssFramework"
+    >
+      <option
+        *ngFor="
+          let option of drongosData.cssFrameworks[drongosData.selectedFramework]
+        "
+        [value]="option.value"
+      >
+        {{ option.label }}
+      </option>
+    </select>
+  </div>
+
+  <!-- Form Type selection -->
+  <div *ngIf="drongosData.selectedCssFramework" class="form-group mb-3">
+    <h6>Select Form Type:</h6>
+    <div class="d-flex flex-wrap">
+      <div
+        class="form-check me-3"
+        *ngFor="
+          let option of drongosData.selectedFramework
+            ? drongosData.formTypes[drongosData.selectedFramework]
+            : []
+        "
+      >
+        <input
+          class="form-check-input"
+          type="radio"
+          [value]="option.value"
+          [(ngModel)]="drongosData.selectedFormType"
+        />
+        <label class="form-check-label ms-1">
+          {{ option.label }}
+        </label>
+      </div>
+    </div>
+  </div>
+</div>

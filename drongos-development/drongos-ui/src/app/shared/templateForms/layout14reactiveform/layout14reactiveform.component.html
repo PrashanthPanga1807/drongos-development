@@ -1,0 +1,39 @@
+<div class="container-fluid p-3">
+    <div class="row">
+      <div class="col-md-4">
+        <h3 class="text-start mb-4">Login</h3>
+        <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" novalidate>
+          <div *ngFor="let field of fields" class="mb-3">
+            <div class="row">
+              <div class="col-md-4">
+                <label [for]="field.id" class="form-label">{{ field.label }}</label>
+              </div>
+              <div class="col-md-8">
+                <input
+                  [type]="field.type"
+                  [id]="field.id"
+                  class="form-control"
+                  [formControlName]="field.name"
+                  [attr.required]="field.required ? true : null"
+                  [attr.minlength]="field.minlength"
+                  [ngClass]="{ 'is-invalid': formControl[field.name].invalid && formControl[field.name].touched }"
+                />
+                <div *ngIf="formControl[field.name].invalid && formControl[field.name].touched" class="invalid-feedback">
+                  <div *ngIf="formControl[field.name].errors?.['required']">{{ field.label }} is required.</div>
+                  <div *ngIf="field.type === 'email' && formControl[field.name].errors?.['email']">Invalid email format.</div>
+                  <div *ngIf="field.minlength && formControl[field.name].errors?.['minlength']">
+                    {{ field.label }} must be at least {{ field.minlength }} characters long.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+  
+          <button type="submit" class="btn btn-primary w-100" >
+            Login
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+  

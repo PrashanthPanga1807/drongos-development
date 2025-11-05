@@ -1,0 +1,67 @@
+
+<div (mousemove)="mouseMoved($event)" (mouseup)="mouseUp()">
+  <div
+    class="example-box"
+    [ngStyle]="{
+      'top.px': position.y,
+      'left.px': position.x,
+      position: 'absolute',
+      visibility: showPreview ? 'visible' : 'hidden'
+    }"
+  >
+    <i [class]="iconData?.element?.icon "></i>
+  </div>
+
+  <div
+    *ngIf="iconData?.element?.type === 'button'"
+    class="example-box"
+    [ngStyle]="{
+      'top.px': position.y,
+      'left.px': position.x,
+      position: 'absolute',
+      visibility: showPreview ? 'visible' : 'hidden'
+    }"
+  >
+    <button [class]="'btn ' + (iconData?.element?.class || '')">
+      {{ iconData?.element?.label }}
+    </button>
+  </div>
+
+  <div class="container-fluid">
+    <div class="row vh-100" (click)="onOutsideViewport($event)">
+      <left-nav
+        class="col-md-3"
+        (selectedIcon)="onIconSelected($event)"
+        (selectedButton)="onButtonSelected($event)"
+        [formElements]="formElements"
+        [buttonTypes]="buttonTypes"
+      >
+      </left-nav>
+      <!-- (click)="stopPropagation($event)" -->
+
+      <view-port
+        class="col-md-6"
+        #viewport
+        (viewportClicked)="onViewportClick($event)"
+        (iconDropped)="onDrop($event)"
+        (componentSelected)="onComponentSelected($event)"
+      >
+      </view-port>
+
+      <right-nav
+        class="col-md-3"
+        (addRow)="callModifyGrid('add', 'row')"
+        (removeRow)="callModifyGrid('remove', 'row')"
+        (addColumn)="callModifyGrid('add', 'col')"
+        (removeColumn)="callModifyGrid('remove', 'col')"
+        (mergeColumns)="callMergeFields('col')"
+        (showRightNav)="(showRightNav)"
+        (instanceChange)="updateInstanceProperties($event)"
+        (frameworkChange)="updateJsonFramework($event)"
+        (alignmentChanged)="handleAlignmentChange($event)"
+        (click)="stopPropagation($event)"
+      >
+      </right-nav>
+    </div>
+  </div>
+</div>

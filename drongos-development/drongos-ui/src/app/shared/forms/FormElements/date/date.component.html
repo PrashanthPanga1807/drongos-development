@@ -1,0 +1,12 @@
+<!-- <input  type="date" class="form-control"> -->
+
+
+<input type="date" class="form-control" id="datePicker" 
+[(ngModel)]="data[0].slctdDate"
+[ngClass]="data[0].Size"
+(ngModelChange)="onDateChange($event)" 
+[min]="data[0].minD"
+[max]="data[0].maxD"
+[attr.required]="data[0].req ? true : null" />
+
+  

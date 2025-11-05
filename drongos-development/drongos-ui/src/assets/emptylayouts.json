@@ -1,0 +1,4694 @@
+[[],
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Login With",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": ""
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Google",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "primary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Apple",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "secondary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": "left"
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Email",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "Enter your email",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Password",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Forgot Password?",
+          "clr": "#366ae2",
+          "bgClr": "",
+          "buttonType": "link",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter Your Password",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Submit",
+          "clr": "#fafafa",
+          "bgClr": "",
+          "buttonType": "success",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Don't have an account?Sign up",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Registration",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Full Name",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your name",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": 18,
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Email",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "Enter your email",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "",
+          "fntSz": null,
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Mobile Number",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Date Of Birth",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your number",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": 18,
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "date",
+        "formElementData": {
+          "slctdDate": "2024-10-03",
+          "val": "",
+          "type": "date",
+          "action": "",
+          "minD": "2024-01-01",
+          "maxD": "2024-12-31",
+          "req": true,
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Gender",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "disabled",
+          "lbl": "",
+          "text": "Male",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": ""
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "",
+          "text": "Female",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": ""
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "",
+          "text": "Other",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": ""
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Address",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your address",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": 18,
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Country",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Postal Code",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "select",
+        "formElementData": {
+          "type": "dropdown",
+          "action": "DROPDOWN_CHANGES",
+          "slctdOpt": "Option3",
+          "opts": ["India", "Australia", "Germany", "UK", "USA"],
+          "plchldr": "Select an option",
+          "req": true,
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your postal code",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": 18,
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Submit",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "secondary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Registration",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Full Name",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Date of Birth",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Email",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your name",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": 16,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "date",
+        "formElementData": {
+          "slctdDate": "2024-09-08",
+          "val": "",
+          "type": "date",
+          "action": "",
+          "minD": "2024-01-01",
+          "maxD": "2024-12-31",
+          "req": true,
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "Enter your email",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Phone Number",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Gender",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Occupation",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your number",
+          "inputType": "number",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": 16,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "select",
+        "formElementData": {
+          "type": "dropdown",
+          "action": "DROPDOWN_CHANGES",
+          "slctdOpt": "Option3",
+          "opts": ["Male", "Female", "Other"],
+          "plchldr": "Select an option",
+          "req": true,
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your occupation",
+          "inputType": "number",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": 16,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Submit",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "secondary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Registration",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Full Name",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Username",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your name",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your username",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Email",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Phone number",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "Enter your email",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "",
+          "fntSz": 16,
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your number",
+          "inputType": "number",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Password",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Confirm Password",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your password",
+          "inputType": "password",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your password",
+          "inputType": "password",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-lg"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Gender",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "",
+          "text": "Male",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": ""
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "",
+          "text": "Female",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": ""
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "",
+          "text": "Other",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": ""
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Register",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "primary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Registration Form",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "First Name",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Last Name",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": [
+          {
+            "type": "input",
+            "plchldr": "",
+            "inputType": "number",
+            "action": "SIZE",
+            "wdt": "",
+            "ht": "",
+            "brdrClr": "",
+            "icon": "",
+            "req": true,
+            "minL": 5,
+            "maxL": 50,
+            "ptrn": "",
+            "ptrnErrMsg": "",
+            "reqErrMsg": "",
+            "fntSz": "",
+            "fntWt": "",
+            "fntStl": "",
+            "fntFam": "",
+            "Size": "form-control-sm"
+          }
+        ],
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Email Address",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Phone",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "",
+          "inputType": "number",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "City",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Country",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "select",
+        "formElementData": [
+          {
+            "type": "dropdown",
+            "action": "DROPDOWN_CHANGES",
+            "slctdOpt": "Medium",
+            "opts": ["Option1", "Option2", "Option3"],
+            "plchldr": "Select an option",
+            "req": true,
+            "Size": "form-control-sm"
+          }
+        ],
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "select",
+        "formElementData": [
+          {
+            "type": "dropdown",
+            "action": "DROPDOWN_CHANGES",
+            "slctdOpt": "Medium",
+            "opts": ["Option1", "Option2", "Option3"],
+            "plchldr": "Select an option",
+            "req": true,
+            "Size": "form-control-sm"
+          }
+        ],
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Get Started",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "primary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ]
+  ],
+
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Job Application Form",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Full Name",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 18,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": [
+          {
+            "type": "input",
+            "plchldr": "No file chooen",
+            "inputType": "text",
+            "action": "SIZE",
+            "wdt": "",
+            "ht": "",
+            "brdrClr": "",
+            "icon": "",
+            "req": true,
+            "minL": 5,
+            "maxL": 50,
+            "ptrn": "",
+            "ptrnErrMsg": "",
+            "reqErrMsg": "",
+            "fntSz": "",
+            "fntWt": "",
+            "fntStl": "",
+            "fntFam": "Verdana",
+            "Size": "form-control-sm"
+          }
+        ],
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Email",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 18,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Verdana",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Phone No.",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 18,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "",
+          "inputType": "number",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Verdana",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Position",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 18,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Verdana",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Resume",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 18,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Choose File",
+          "clr": "#070303",
+          "bgClr": "",
+          "buttonType": "light",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "No file chooen",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Verdana",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "CoverLetter",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 17,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "textarea",
+        "formElementData": {
+          "type": "textarea",
+          "plchldr": "",
+          "action": "TEXT_AREA",
+          "row": 0,
+          "col": null,
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "empty",
+        "label": "Empty",
+        "height": 50,
+        "width": 25
+      },
+      {
+        "type": "checkbox",
+        "formElementData": {
+          "state": "enabled",
+          "text": "I agree to the terms and conditions.",
+          "type": "checkbox",
+          "action": "CHECKBOX_SELECTED",
+          "chkd": false,
+          "req": false,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": ""
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "empty",
+        "label": "Empty",
+        "height": 50,
+        "width": 25
+      },
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Submit Application",
+          "clr": "#ffffff",
+          "bgClr": "",
+          "buttonType": "primary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Registration",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Georgia"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your name",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Georgia",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "Enter your email",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Georgia",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your number",
+          "inputType": "number",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Georgia",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "date",
+        "formElementData": [
+          {
+            "slctdDate": "",
+            "val": "",
+            "type": "date",
+            "action": "",
+            "minD": "2024-01-01",
+            "maxD": "2024-12-31",
+            "req": true,
+            "Size": "form-control"
+          }
+        ],
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "textarea",
+        "formElementData": {
+          "type": "textarea",
+          "plchldr": "Enter your address",
+          "action": "TEXT_AREA",
+          "row": 0,
+          "col": 0,
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "select",
+        "formElementData": [
+          {
+            "type": "dropdown",
+            "action": "DROPDOWN_CHANGES",
+            "slctdOpt": "Medium",
+            "opts": ["Option1", "Option2", "Option3"],
+            "plchldr": "Select an option",
+            "req": true,
+            "Size": "form-control-sm"
+          }
+        ],
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your postal code",
+          "inputType": "number",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Georgia",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Submit",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "secondary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Product Review",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Comic Sans MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your name",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Comic Sans MS",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "Enter your email",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Comic Sans MS",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter your product name",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Comic Sans MS",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "textarea",
+        "formElementData": {
+          "type": "textarea",
+          "plchldr": "Write your review here",
+          "action": "TEXT_AREA",
+          "row": 0,
+          "col": 0,
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "normal",
+          "fntFam": "Comic Sans MS",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Rating",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 18,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Comic Sans MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "",
+          "text": " 1 Star",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Comic Sans MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 20,
+        "alignment": ""
+      },
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "",
+          "text": " 2 Stars",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Comic Sans MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 20,
+        "alignment": ""
+      },
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "",
+          "text": " 3 Stars",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Comic Sans MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 20,
+        "alignment": ""
+      },
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "",
+          "text": " 4 Stars",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Comic Sans MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 20,
+        "alignment": ""
+      },
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "",
+          "text": " 5 Stars",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Comic Sans MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 20,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Submit Review",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "secondary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Register",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "First Name",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Last Name",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "User Name",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "fa fa-user",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Trebuchet MS",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "Email Address",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "fas fa-envelope",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Trebuchet MS",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Password",
+          "inputType": "password",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "fa fa-lock",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Trebuchet MS",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "checkbox",
+        "formElementData": {
+          "state": "enabled",
+          "text": " I agree to terms and conditions.",
+          "type": "checkbox",
+          "action": "CHECKBOX_SELECTED",
+          "chkd": false,
+          "req": false,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Create Account",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "primary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Contact Us",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "",
+          "fntFam": ""
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "First Name",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Last Name",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "Your email",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Your Phone",
+          "inputType": "number",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "textarea",
+        "formElementData": {
+          "type": "textarea",
+          "plchldr": "Your Message",
+          "action": "TEXT_AREA",
+          "row": 0,
+          "col": 0,
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Send Message",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "primary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Contact Us",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "First Name",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "fa fa-user",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Last Name",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "fa fa-id-card",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "Your Email",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "fas fa-envelope",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Last Name",
+          "inputType": "number",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "fa fa-phone",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "textarea",
+        "formElementData": {
+          "type": "textarea",
+          "plchldr": "Your message",
+          "action": "TEXT_AREA",
+          "row": 5,
+          "col": 100,
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "disabled",
+          "icon": "",
+          "lbl": "Send message",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "primary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ]
+  ],
+
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Login",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Username",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter Username",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "fa fa-user",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": 16,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Password",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 20,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Enter Password",
+          "inputType": "password",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "fa fa-lock",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": 16,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Submit",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "primary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ]
+  ],
+
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Email",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": ""
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": [
+          {
+            "type": "input",
+            "plchldr": "Placeholder",
+            "inputType": "text",
+            "action": "SIZE",
+            "wdt": "",
+            "ht": "",
+            "brdrClr": "",
+            "icon": "",
+            "req": true,
+            "minL": 5,
+            "maxL": 50,
+            "ptrn": "",
+            "ptrnErrMsg": "",
+            "reqErrMsg": "",
+            "fntSz": "",
+            "fntWt": "",
+            "fntStl": "",
+            "fntFam": "",
+            "Size": "form-control-sm"
+          }
+        ],
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Password",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": ""
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": [
+          {
+            "type": "input",
+            "plchldr": "Placeholder",
+            "inputType": "text",
+            "action": "SIZE",
+            "wdt": "",
+            "ht": "",
+            "brdrClr": "",
+            "icon": "",
+            "req": true,
+            "minL": 5,
+            "maxL": 50,
+            "ptrn": "",
+            "ptrnErrMsg": "",
+            "reqErrMsg": "",
+            "fntSz": "",
+            "fntWt": "",
+            "fntStl": "",
+            "fntFam": "",
+            "Size": "form-control-sm"
+          }
+        ],
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Login",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "primary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ]
+  ],
+
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Product Feedback",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Courier New"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "Product Name",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "fas fa-box",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Courier New",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "select",
+        "formElementData": {
+          "type": "dropdown",
+          "action": "DROPDOWN_CHANGES",
+          "slctdOpt": "Option3",
+          "opts": ["1", "2", "3"],
+          "plchldr": "Select an option",
+          "req": true,
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "textarea",
+        "formElementData": {
+          "type": "textarea",
+          "plchldr": "Feedback Comments",
+          "action": "TEXT_AREA",
+          "row": 0,
+          "col": 0,
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Submit",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "primary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Feedback Form",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "We would love to hear your thoughts",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 10,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Feedback Type",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 17,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "",
+          "text": "Comments",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": 17,
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "",
+          "text": "Suggestions",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": 17,
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "radio",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "",
+          "text": "Questions",
+          "type": "radio",
+          "action": "RADIO_SELECTED",
+          "req": true,
+          "fntSz": 17,
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Describe your Feedback:",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 17,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "textarea",
+        "formElementData": {
+          "type": "textarea",
+          "plchldr": "Enter Content",
+          "action": "TEXT_AREA",
+          "row": 0,
+          "col": 0,
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "normal",
+          "fntFam": "Verdana",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Name  ",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 17,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": [
+          {
+            "type": "input",
+            "plchldr": "Last name",
+            "inputType": "text",
+            "action": "SIZE",
+            "wdt": "",
+            "ht": "",
+            "brdrClr": "",
+            "icon": "",
+            "req": true,
+            "minL": 5,
+            "maxL": 50,
+            "ptrn": "",
+            "ptrnErrMsg": "",
+            "reqErrMsg": "",
+            "fntSz": "",
+            "fntWt": "",
+            "fntStl": "",
+            "fntFam": "",
+            "Size": "form-control-sm"
+          }
+        ],
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": [
+          {
+            "type": "input",
+            "plchldr": "Last name",
+            "inputType": "text",
+            "action": "SIZE",
+            "wdt": "",
+            "ht": "",
+            "brdrClr": "",
+            "icon": "",
+            "req": true,
+            "minL": 5,
+            "maxL": 50,
+            "ptrn": "",
+            "ptrnErrMsg": "",
+            "reqErrMsg": "",
+            "fntSz": "",
+            "fntWt": "",
+            "fntStl": "",
+            "fntFam": "",
+            "Size": "form-control-sm"
+          }
+        ],
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "FirstName",
+          "clr": "#d3caca",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 10,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "LasttName",
+          "clr": "#d3caca",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 10,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "E-mail ",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 10,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "Place Holder",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Verdana",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "example@example.com",
+          "clr": "#d3caca",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 10,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Submit",
+          "clr": "",
+          "bgClr": "",
+          "buttonType": "success",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn",
+          "buttonStretch": false
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ]
+  ],
+
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Class Registration",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Fill out the form carefully for registration",
+          "clr": "#8c8c8c",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 10,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Student Name",
+          "clr": "#050505",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 17,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": [
+          {
+            "type": "input",
+            "plchldr": "",
+            "inputType": "text",
+            "action": "SIZE",
+            "wdt": "",
+            "ht": "",
+            "brdrClr": "",
+            "icon": "",
+            "req": true,
+            "minL": 5,
+            "maxL": 50,
+            "ptrn": "",
+            "ptrnErrMsg": "",
+            "reqErrMsg": "",
+            "fntSz": "",
+            "fntWt": "",
+            "fntStl": "",
+            "fntFam": "",
+            "Size": "form-control"
+          }
+        ],
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": [
+          {
+            "type": "input",
+            "plchldr": "",
+            "inputType": "text",
+            "action": "SIZE",
+            "wdt": "",
+            "ht": "",
+            "brdrClr": "",
+            "icon": "",
+            "req": true,
+            "minL": 5,
+            "maxL": 50,
+            "ptrn": "",
+            "ptrnErrMsg": "",
+            "reqErrMsg": "",
+            "fntSz": "",
+            "fntWt": "",
+            "fntStl": "",
+            "fntFam": "",
+            "Size": "form-control"
+          }
+        ],
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "First Name",
+          "clr": "#6f6d6d",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 10,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Middle Name",
+          "clr": "#6f6d6d",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 10,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Last Name",
+          "clr": "#6f6d6d",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 10,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 33.333333333333336,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Gender",
+          "clr": "#1a1919",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 17,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Student E-mail",
+          "clr": "#1a1919",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 17,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "select",
+        "formElementData": {
+          "type": "dropdown",
+          "action": "DROPDOWN_CHANGES",
+          "slctdOpt": "Option3",
+          "opts": ["1", "2", "3", "4", "5"],
+          "plchldr": "Select an option",
+          "req": true,
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "Place Holder",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Trebuchet MS",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "empty",
+        "label": "Empty",
+        "height": 50,
+        "width": 50
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "example@example.com",
+          "clr": "#656161",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 10,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Student ID",
+          "clr": "#1a1919",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 10,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "List of Classes",
+          "clr": "#1a1919",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 10,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Trebuchet MS"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "text",
+        "formElementData": [
+          {
+            "type": "input",
+            "plchldr": "",
+            "inputType": "text",
+            "action": "SIZE",
+            "wdt": "",
+            "ht": "",
+            "brdrClr": "",
+            "icon": "",
+            "req": true,
+            "minL": 5,
+            "maxL": 50,
+            "ptrn": "",
+            "ptrnErrMsg": "",
+            "reqErrMsg": "",
+            "fntSz": "",
+            "fntWt": "",
+            "fntStl": "",
+            "fntFam": "",
+            "Size": "form-control"
+          }
+        ],
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      },
+      {
+        "type": "select",
+        "formElementData": {
+          "type": "dropdown",
+          "action": "DROPDOWN_CHANGES",
+          "slctdOpt": "Others",
+          "opts": ["1", "2", "3", "4", "5"],
+          "plchldr": "Select an option",
+          "req": true,
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Submit",
+          "clr": "#121212",
+          "bgClr": "#7717ab",
+          "buttonType": "outline-primary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn",
+          "buttonStretch": false
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ]
+  ],
+
+  [
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Job Application Form",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 30,
+          "fntWt": "bold",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 100,
+        "alignment": "center"
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Full Name",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 18,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "0": {
+            "type": "input",
+            "plchldr": "No file chooen",
+            "inputType": "text",
+            "action": "SIZE",
+            "wdt": "",
+            "ht": "",
+            "brdrClr": "",
+            "icon": "",
+            "req": true,
+            "minL": 5,
+            "maxL": 50,
+            "ptrn": "",
+            "ptrnErrMsg": "",
+            "reqErrMsg": "",
+            "fntSz": "",
+            "fntWt": "",
+            "fntStl": "",
+            "fntFam": "Verdana",
+            "Size": "form-control-sm"
+          }
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Email",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 18,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "email",
+        "formElementData": {
+          "plchldr": "",
+          "req": true,
+          "type": "email",
+          "action": "EMAIL_ENTERED",
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "icon": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Verdana",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Phone No.",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 18,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "",
+          "inputType": "number",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Verdana",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Position",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 18,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Verdana",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "Resume",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 18,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Choose File",
+          "clr": "#070303",
+          "bgClr": "",
+          "buttonType": "light",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "text",
+        "formElementData": {
+          "type": "input",
+          "plchldr": "No file chooen",
+          "inputType": "text",
+          "action": "SIZE",
+          "wdt": "",
+          "ht": "",
+          "brdrClr": "",
+          "icon": "",
+          "req": true,
+          "minL": 5,
+          "maxL": 50,
+          "ptrn": "",
+          "ptrnErrMsg": "",
+          "reqErrMsg": "",
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "Verdana",
+          "Size": "form-control-sm"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 50,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "label",
+        "formElementData": {
+          "state": "enabled",
+          "lbl": "CoverLetter",
+          "clr": "black",
+          "type": "label",
+          "action": "Label_change",
+          "fntSz": 17,
+          "fntWt": "normal",
+          "fntStl": "normal",
+          "fntFam": "Verdana"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 25,
+        "alignment": ""
+      },
+      {
+        "type": "textarea",
+        "formElementData": {
+          "type": "textarea",
+          "plchldr": "",
+          "action": "TEXT_AREA",
+          "row": 0,
+          "col": null,
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "form-control"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "empty",
+        "label": "Empty",
+        "height": 50,
+        "width": 25
+      },
+      {
+        "type": "checkbox",
+        "formElementData": {
+          "state": "enabled",
+          "text": "I agree to the terms and conditions.",
+          "type": "checkbox",
+          "action": "CHECKBOX_SELECTED",
+          "chkd": false,
+          "req": false,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": ""
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ],
+    [
+      {
+        "type": "empty",
+        "label": "Empty",
+        "height": 50,
+        "width": 25
+      },
+      {
+        "type": "button",
+        "formElementData": {
+          "action": "BUTTON_ENTERED",
+          "type": "button",
+          "state": "",
+          "icon": "",
+          "lbl": "Submit Application",
+          "clr": "#ffffff",
+          "bgClr": "",
+          "buttonType": "primary",
+          "req": true,
+          "fntSz": "",
+          "fntWt": "",
+          "fntStl": "",
+          "fntFam": "",
+          "Size": "btn"
+        },
+        "label": "Component",
+        "height": 50,
+        "width": 75,
+        "alignment": ""
+      }
+    ]
+  ]
+]

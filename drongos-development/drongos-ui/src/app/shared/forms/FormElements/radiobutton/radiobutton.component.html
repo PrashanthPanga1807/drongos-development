@@ -1,0 +1,53 @@
+    <!-- <div [ngStyle]="cssProperties">
+      <input type="radio"
+             [id]="radioInstance.value"
+             [name]="radioInstance.name"
+             [value]="radioInstance.value"
+             [attr.disabled]="radioInstance.attribute === 'disabled' ? true : null"
+             [checked]="radioInstance.attribute === 'checked' ? true : null">
+
+      <label [for]="radioInstance.value" *ngIf="!isEditing; else editTemplate" (click)="startEditing()">
+        {{ radioInstance.label || 'Enter text here' }}
+      </label>
+      
+      <ng-template #editTemplate>
+        <input type="text" [(ngModel)]="text" (keydown.enter)="saveText()" (blur)="saveText()"
+               placeholder="Enter text here" class="edit-label">
+      </ng-template>
+    </div>
+     -->
+  
+     <!-- <input  type="radio" class="form-check-input"> -->
+     <div class="form-check" 
+     [ngStyle]="{
+       'font-size': data[0].fntSz ? data[0].fntSz + 'px' : 'inherit',  
+       'font-weight': data[0].fntWt || 'normal',  
+       'font-style': data[0].fntStl || 'normal',
+       'font-family': data[0].fntFam || 'inherit'
+     }">
+     
+     <!-- Radio Button Input -->
+     <input 
+       class="form-check-input" 
+       type="radio" 
+       [id]="'radio-' + data[0].lbl" 
+       [name]="'radio-' + data[0].action" 
+       [(ngModel)]="data[0].state" 
+       [value]="data[0].lbl"
+       [disabled]="data[0].state === 'disabled'">
+       
+     <!-- Radio Button Label -->
+     <label 
+       class="form-check-label" 
+       [for]="'radio-' + data[0].lbl"
+       [ngStyle]="{
+         'font-size': data[0].fntSz ? data[0].fntSz + 'px' : 'inherit',  
+         'font-weight': data[0].fntWt || 'normal',  
+         'font-style': data[0].fntStl || 'normal',
+         'font-family': data[0].fntFam || 'inherit'
+       }">
+       {{ data[0].text }} <!-- Display the editable text -->
+     </label>
+   </div>
+
+    

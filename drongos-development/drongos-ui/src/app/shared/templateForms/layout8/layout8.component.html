@@ -1,0 +1,249 @@
+<!-- <div class="container mx-auto text-left">
+    <div class="row justify-content-center">
+      <div class="col-8 mt-5">
+        <form #registrationForm="ngForm" (ngSubmit)="onSubmit(registrationForm)" class="container shadow-lg bg-white p-5 fs-5">
+          <div class="row mb-3">
+            <div class="col-12">
+              <h1><u> Registration</u></h1><br>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col-12 col-sm-6">
+              <input type="text" id="fullName" name="fullName" class="form-control p-3" ngModel #fullName="ngModel"
+                     required pattern="[A-Za-z ]+" placeholder="Enter your name" />
+              <div *ngIf="fullName.touched && fullName.invalid" class="text-danger">
+                <div *ngIf="fullName.errors?.['required']">Full Name is required.</div>
+                <div *ngIf="fullName.errors?.['pattern']">Full Name must contain only alphabets.</div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6">
+              <input type="text" placeholder="Enter your username" id="userName" name="userName" class="form-control p-3" ngModel #userName="ngModel"
+                     required />
+              <div *ngIf="userName.touched && userName.invalid" class="text-danger">
+                <div *ngIf="userName.errors?.['required']">UserName is required.</div>
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col-12 col-sm-6">
+              <input type="email" id="email" placeholder="Enter your email" name="email" class="form-control p-3" ngModel #email="ngModel"
+                     required email />
+              <div *ngIf="email.touched && email.invalid" class="text-danger">
+                <div *ngIf="email.errors?.['required']">Email is required.</div>
+                <div *ngIf="email.errors?.['email']">Valid Email is required.</div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6">
+              <input type="tel" id="phone" name="phone" placeholder="Enter your number" class="form-control p-3" ngModel #phone="ngModel"
+                     required pattern="^\d{10}$" />
+              <div *ngIf="phone.touched && phone.invalid" class="text-danger">
+                <div *ngIf="phone.errors?.['required']">Phone number is required.</div>
+                <div *ngIf="phone.errors?.['pattern']">Valid Phone number is required (10 digits).</div>
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col-12 col-sm-6">
+              <input type="password" id="password" name="password" placeholder="Enter your password" class="form-control py-3" ngModel #password="ngModel"
+                     required minlength="6" />
+              <div *ngIf="password.touched && password.invalid" class="text-danger">
+                <div *ngIf="password.errors?.['required']">Password is required.</div>
+                <div *ngIf="password.errors?.['minlength']">Password must be at least 6 characters long.</div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6">
+              <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Enter your confirm password" class="form-control py-3"
+                     ngModel #confirmPassword="ngModel" required minlength="6" />
+              <div *ngIf="confirmPassword.touched && confirmPassword.invalid" class="text-danger">
+                <div *ngIf="confirmPassword.errors?.['required']">Confirm Password is required.</div>
+                <div *ngIf="confirmPassword.errors?.['minlength']">Confirm Password must be at least 6 characters long.</div>
+              </div>
+            </div>
+          </div>
+  
+  
+          <div class="row mb-2">
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary w-100 fs-4 ">Register</button>
+            </div>
+          </div>
+  
+          <div *ngIf="submitted && registrationForm.valid" class="alert alert-success mt-3">
+            Form submitted successfully!
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+   -->
+
+   <div class="container mx-auto text-left">
+    <div class="row justify-content-center">
+      <div class="col-8 mt-5">
+        <form #reviewForm="ngForm" (ngSubmit)="onSubmit(reviewForm)" class="container shadow-lg bg-white p-5 fs-5">
+          <div class="row mb-3">
+            <div class="col-12">
+              <h1><u>Product Review</u></h1><br>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col">
+              <input
+                type="text"
+                id="reviewerName"
+                name="reviewerName"
+                class="form-control p-3"
+                ngModel
+                #reviewerName="ngModel"
+                required
+                pattern="[A-Za-z ]+"
+                placeholder="Enter your name"
+              />
+              <div *ngIf="reviewerName.touched && reviewerName.invalid" class="text-danger">
+                <div *ngIf="reviewerName.errors?.['required']">Name is required.</div>
+                <div *ngIf="reviewerName.errors?.['pattern']">Name must contain only alphabets.</div>
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-control p-3"
+                ngModel
+                #email="ngModel"
+                required
+                email
+                placeholder="Enter your email"
+              />
+              <div *ngIf="email.touched && email.invalid" class="text-danger">
+                <div *ngIf="email.errors?.['required']">Email is required.</div>
+                <div *ngIf="email.errors?.['email']">Valid Email is required.</div>
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col">
+              <input
+                type="text"
+                id="productName"
+                name="productName"
+                class="form-control p-3"
+                ngModel
+                #productName="ngModel"
+                required
+                placeholder="Enter the product name"
+              />
+              <div *ngIf="productName.touched && productName.invalid" class="text-danger">
+                <div *ngIf="productName.errors?.['required']">Product name is required.</div>
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col">
+              <textarea
+                id="reviewText"
+                name="reviewText"
+                class="form-control p-3"
+                ngModel
+                #reviewText="ngModel"
+                required
+                rows="5"
+                placeholder="Write your review here"
+              ></textarea>
+              <div *ngIf="reviewText.touched && reviewText.invalid" class="text-danger">
+                <div *ngIf="reviewText.errors?.['required']">Review text is required.</div>
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col">
+              <label class="form-label">Rating</label>
+              <div class="d-flex">
+                <input
+                  type="radio"
+                  id="rating1"
+                  name="rating"
+                  value="1"
+                  ngModel
+                  required
+                  class="form-check-input me-2"
+                />
+                <label for="rating1" class="form-check-label">1 Star</label>
+                <input
+                  type="radio"
+                  id="rating2"
+                  name="rating"
+                  value="2"
+                  ngModel
+                  required
+                  class="form-check-input me-2 ms-3"
+                />
+                <label for="rating2" class="form-check-label">2 Stars</label>
+                <input
+                  type="radio"
+                  id="rating3"
+                  name="rating"
+                  value="3"
+                  ngModel
+                  required
+                  class="form-check-input me-2 ms-3"
+                />
+                <label for="rating3" class="form-check-label">3 Stars</label>
+                <input
+                  type="radio"
+                  id="rating4"
+                  name="rating"
+                  value="4"
+                  ngModel
+                  required
+                  class="form-check-input me-2 ms-3"
+                />
+                <label for="rating4" class="form-check-label">4 Stars</label>
+                <input
+                  type="radio"
+                  id="rating5"
+                  name="rating"
+                  value="5"
+                  ngModel
+                  required
+                  class="form-check-input me-2 ms-3"
+                />
+                <label for="rating5" class="form-check-label">5 Stars</label>
+              </div>
+              <div *ngIf="!reviewForm.controls['rating']?.valid && reviewForm.submitted" class="text-danger">
+                Rating is required.
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-2">
+            <div class="col-12">
+              <button
+                type="submit"
+                class="btn btn-secondary w-100 fs-4"
+                [disabled]="reviewForm.invalid"
+              >
+                Submit Review
+              </button>
+            </div>
+          </div>
+  
+          <div *ngIf="submitted && reviewForm.valid" class="alert alert-success mt-3">
+            Review submitted successfully!
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  

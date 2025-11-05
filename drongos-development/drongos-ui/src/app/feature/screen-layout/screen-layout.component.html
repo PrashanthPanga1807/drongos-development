@@ -1,0 +1,148 @@
+<div class="main-container">
+    <div class="header">
+        <app-group-button class="view" orientation="horizontal" (iconSelected)="onIconSelected($event)">
+            <div *ngFor="let icon of icons" title="{{icon}}" appGroupButtonDirective></div>
+        </app-group-button>
+    </div>
+
+    <div class="main-content">
+
+        <div class="main-sidebar">
+
+            <div class="sub-sidebar">
+                <div class="header">
+                    <app-group-button orientation="vertical" (iconSelected)="onIconSelected($event)"
+                        (view)="onIconSelected($event)">
+                        <div class="icon-size" *ngFor="let icon of sideBarIcons" title="{{icon.viewName}}"
+                            appGroupButtonDirective>
+                        </div>
+                    </app-group-button>
+                </div>
+            </div>
+
+            <div #scrollableContent class="sub-sidebar1" class="scrollable-content" *ngIf="view">
+                <accordion [multiple]="multiple" [bg_color]="'#E85B81'">
+                    <div class="header" title="Layout" accordionItem>
+                        <ng-template accordionContent>
+                            <span class="icon" (click)="addLayout(item)" *ngFor="let item of layoutItems; let j=index">
+                                <app-icon icon="{{item.icon}}"></app-icon>
+                                <p class="labelText">{{item.iconLabel}}</p>
+                            </span>
+                        </ng-template>
+                    </div>
+
+                    <div class="header" title="Media" accordionItem>
+                        <ng-template accordionContent>
+                            <span class="icon" *ngFor="let item of mediaItems; let j=index">
+                                <app-icon appImage icon="{{item.icon}}"></app-icon>
+                                <p class="labelText">{{item.iconLabel}}</p>
+                            </span>
+                        </ng-template>
+                    </div>
+
+                    <div class="header" title="Typography" accordionItem>
+                        <ng-template accordionContent>
+                            <span class="icon" *ngFor="let item of typographyItems; let j=index">
+                                <app-icon icon="{{item.icon}}" (click)="onClick(item.iconLabel)"></app-icon>
+                                <p class="labelText" (click)="onClick(item.iconLabel)">{{item.iconLabel}}</p>
+                            </span>
+                        </ng-template>
+                    </div>
+
+                    <div class="header" title="Forms" accordionItem>
+                        <ng-template accordionContent>
+                            <accordion [multiple]="multiple" [bg_color]="'white'">
+                                <div class="header" title="Template Forms" accordionItem>
+                                    <ng-template accordionContent>
+                                        <app-buttons [type]="'secondary'" [widthbtn]="w" [heightbtn]="h"
+                                            [border_radius]="'none'" (click)="addElement('login')">
+                                            <div class="btn"><img src="assets/images/formIcon.svg">Login Form</div>
+                                        </app-buttons>
+                                        <app-buttons [type]="'secondary'" [widthbtn]="w" [heightbtn]="h"
+                                            [border_radius]="'none'" (click)="addElement('signup')">
+                                            <div class="btn"><img src="assets/images/formIcon.svg">SignUp Form</div>
+                                        </app-buttons>
+                                        <app-buttons [type]="'secondary'" [widthbtn]="w" [heightbtn]="h"
+                                            [border_radius]="'none'" (click)="addElement('feedback')">
+                                            <div class="btn"><img src="assets/images/formIcon.svg">Feedback Form</div>
+                                        </app-buttons>
+                                    </ng-template>
+                                </div>
+                                <div class="header" title="Custom Forms" accordionItem>
+                                    <ng-template accordionContent>
+                                        <app-buttons [type]="'secondary'" [widthbtn]="w" [heightbtn]="h"
+                                            [border_radius]="'none'">
+                                            <div class="btn1"><img src="assets/images/plus_symbol.svg">Add Form</div>
+                                        </app-buttons>
+                                    </ng-template>
+                                </div>
+                                <div class="header" title="Form Elements" accordionItem>
+                                    <ng-template accordionContent>
+                                        @for(item of FormElements; track item.icon; let j=$index){
+                                            <span class="icon">
+                                                <app-icon icon="{{item.icon}}" (click)="addFormElement(item)"></app-icon>
+                                                <p class="labelText" (click)="addFormElement(item)">{{item.iconLabel}}</p>
+                                            </span>
+                                        }
+                                    </ng-template>
+                                </div>
+                            </accordion>
+                        </ng-template>
+                    </div>
+
+                    <div class="header" title="Custom Layout" accordionItem>
+                        <ng-template accordionContent>
+                            <app-buttons [type]="'secondary'" [widthbtn]="w" [heightbtn]="h" [border_radius]="'none'">
+                                <div class="btn1"><img src="assets/images/plus_symbol.svg">Add Layout</div>
+                            </app-buttons>
+                        </ng-template>
+                    </div>
+                </accordion>
+            </div>
+        </div>
+
+        <div class="content">
+            <app-frame-component (messageEvent)="frameTemplate1=$event" #frameComponent #Container
+                [selectedAlignment]="selectedAlignment" [selectedIcon]="selectedIcon"
+                [groupButton]="groupButton"></app-frame-component>
+        </div>
+        <div class="sidebar-right">
+            <div class="propertyButtons">
+                    <div class="radio-content">
+                        <label class="alignment-label">Alignments:</label>
+                        <label class="radio-label">
+                            <input type="radio" name="alignment" (click)="selectAlignment('Horizontal')" />
+                            Horizontal
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="alignment" (click)="selectAlignment('Vertical')" checked />
+                            Vertical
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="alignment" (click)="selectAlignment('Center')" />
+                            Center
+                        </label>
+                    </div>
+                    <app-buttons [type]="'primary'" [widthbtn]="'150px'" [heightbtn]="'50px'" [border_radius]="'10px'"
+                    (click)="generateJSON()">
+                    Generate JSON
+                </app-buttons>  
+            </div>
+            <div class="properties">
+                <div *ngFor="let item of frameComponent.formItemsArray; let i = index ">
+                        <app-css-properties-editor [cssProperties]="item.cssProperties"></app-css-properties-editor>
+                  </div>
+            </div>
+
+            <div [ngClass]="{'bordered': isJsonGenerated}" class="json-container">
+                @if(formElementsJson !== 'no data'){
+                <pre>{{ formElementsJson }}</pre>
+                }
+                @else{
+                    <div class="jsonInfo">  No data</div>
+                }
+            </div>
+        </div>
+    </div>
+    <div class="footer">Footer</div>
+</div>

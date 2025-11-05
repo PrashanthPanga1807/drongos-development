@@ -1,0 +1,72 @@
+<div class="container mx-auto text-left" >
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8 col-lg-6">
+        <form #form="ngForm" (ngSubmit)="onSubmit(form)" class="shadow-lg bg-white p-5 fs-5">
+          <!-- Layout 5 Heading -->
+          <div class="row mb-3">
+            <h1 class="col-12">Log in With</h1>
+          </div>
+          <!-- Buttons -->
+          <div class="row mb-3">
+            <div class="col-6">
+              <button type="button" class="btn btn-primary btn-lg">Google</button>
+            </div>
+            <div class="col-6">
+              <button type="button" class="btn btn-secondary btn-lg">Apple</button>
+            </div>
+          </div>
+          <!-- Horizontal Line -->
+          <div class="row mb-3">
+            <div class="col-12">
+              <hr>
+            </div>
+          </div>
+          <!-- Email Field -->
+          <div class="row mb-3">
+            <div class="col-12">
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" class="form-control p-3" id="email" placeholder="enter your email" name="email" ngModel required #email="ngModel">
+                <div *ngIf="form.submitted && email.invalid" class="text-danger">
+                  <small *ngIf="email.errors?.['required']">Email is required</small>
+                  <small *ngIf="email.errors?.['email']">Invalid email format</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Password Section -->
+          <div class="row mb-3">
+            <div class="col-12">
+              <div class="row">
+                <div class="col-6">
+                  <label for="password">Password</label>
+                </div>
+                <div class="col-6 text-right">
+                  <a href="#">Forgot Password?</a>
+                </div>
+                <div class="col-12">
+                  <input type="password" class="form-control p-3" id="password" placeholder="enter your password" name="password" ngModel #password="ngModel" required minlength="6">
+                  <div *ngIf="form.submitted && password.invalid" class="text-danger">
+                    <small *ngIf="password.errors?.['required']">Password is required</small>
+                    <small *ngIf="password.errors?.['minlength']">Password must be at least 6 characters long</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Submit Button -->
+          <div class="row mb-3">
+            <div class="col-12">
+              <button type="submit" class="btn btn-success w-100 p-3 fs-5">Submit</button>
+            </div>
+          </div>
+          <!-- Don't have an account -->
+          <div class="row mb-3">
+            <div class="col-12">
+              <p>Don't have an account? <a href="#">Sign up</a></p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>

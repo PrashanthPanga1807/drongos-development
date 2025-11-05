@@ -1,0 +1,95 @@
+    <!-- <input [type]="data[0].inputType" [placeholder]="data[0].placeholder" class="form-control" >-->
+    
+
+    <!-- <div class="input-group">
+      <div *ngIf="data[0].icon" class="input-group-prepend">
+        <span class="input-group-text"
+        [ngStyle]="{
+          'width': data[0].width ? data[0].width + 'px' : 'auto',
+          'height': data[0].height ? data[0].height + 'px' : 'auto',
+          'border-color': data[0].borderColor || 'initial'}">
+          <i class="{{data[0].icon}}"></i>
+        </span>
+      </div>
+      <input 
+        [type]="data[0].inputType" 
+        [placeholder]="data[0].placeholder" 
+        class="form-control" 
+        [ngStyle]="{
+          'width': data[0].width ? data[0].width + 'px' : 'auto',
+          'height': data[0].height ? data[0].height + 'px' : 'auto',
+          'border-color': data[0].borderColor || 'initial',
+          'font-size': data[0].fontSize ? data[0].fontSize + 'px' : 'initial',
+          'font-weight': data[0].fontWeight || 'normal',
+          'font-style': data[0].fontStyle || 'normal',
+          'font-family': data[0].fontFamily || 'inherit'
+        }"
+      />
+    </div> -->
+
+
+    <div class="input-group" 
+  [ngStyle]="{
+    'font-size': data[0].fntSz ? data[0].fntSz + 'px' : 'initial',  
+    'font-weight': data[0].fntWt || '400',  
+    'font-style': data[0].fntStl || 'normal',
+    'font-family': data[0].fntFam || 'inherit'
+  }">
+
+  <span *ngIf="data[0].icon" class="input-group-text">
+    <i class="{{data[0].icon}}"></i>
+  </span>
+
+  <input 
+  [type]="data[0].inputType" 
+  [placeholder]="data[0].plchldr" 
+  class="form-control" 
+  [ngClass]="data[0].Size"
+  [ngStyle]="{
+    'width': data[0].wdt ? data[0].wdt + 'px' : 'auto',
+    'height': data[0].ht ? data[0].ht + 'px' : 'auto',
+    'font-size': data[0].fntSz ? data[0].fntSz + 'px' : 'initial',
+    'border-color': data[0].brdrClr || '',
+    'font-weight': data[0].fntWt || 'normal',
+    'font-style': data[0].fntStl || 'normal',
+    'font-family': data[0].fntFam || 'inherit'
+  }"
+  >
+</div>
+
+
+
+    <!-- <i *ngIf="data[0].icon" class="{{data[0].icon}}"></i>
+    <input 
+    [type]="data[0].inputType" 
+    [placeholder]="data[0].placeholder" 
+    class="form-control" 
+    [ngStyle]="{
+      'width': data[0].width ? data[0].width + 'px' : 'auto',
+      'height': data[0].height ? data[0].height + 'px' : 'auto',
+      'border-color': data[0].borderColor || 'initial',
+      'font-size': data[0].fontSize ? data[0].fontSize + 'px' : 'initial',
+      'font-weight': data[0].fontWeight || 'normal',
+      'font-style': data[0].fontStyle || 'normal',
+      'font-family': data[0].fontFamily || 'inherit'
+    }"
+  /> -->
+  <!-- <div class="input-container">
+    <i *ngIf="data[0].icon" class="{{data[0].icon}}"></i>
+    <input 
+      [type]="data[0].inputType" 
+      [placeholder]="data[0].placeholder" 
+      class="form-control" 
+      [ngStyle]="{
+        'width': data[0].width ? data[0].width + 'px' : 'auto',
+        'height': data[0].height ? data[0].height + 'px' : 'auto',
+        'border-color': data[0].borderColor || 'initial',
+        'font-size': data[0].fontSize ? data[0].fontSize + 'px' : 'initial',
+        'font-weight': data[0].fontWeight || 'normal',
+        'font-style': data[0].fontStyle || 'normal',
+        'font-family': data[0].fontFamily || 'inherit'
+      }"
+    />
+  </div> -->
+  
+  

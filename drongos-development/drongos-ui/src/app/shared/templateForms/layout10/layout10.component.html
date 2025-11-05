@@ -1,0 +1,182 @@
+<div class="container mx-auto p-3">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-10 col-lg-6 shadow-lg bg-white p-4 p-md-5">
+      <form #form="ngForm" (ngSubmit)="onSubmit(form)" novalidate>
+        <div class="row mb-3">
+          <h2 class="col-12 text-center">General Information</h2>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-12">
+            <label for="title" class="form-label">Title</label>
+            <select id="title" name="title" class="form-control" [(ngModel)]="model.title" #title="ngModel" required>
+              <option *ngFor="let option of titleOptions" [value]="option.value">{{ option.label }}</option>
+            </select>
+            <div *ngIf="title.invalid && (title.dirty || title.touched)" class="text-danger">
+              Title is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-12 col-md-6 mb-3 mb-md-0">
+            <label for="firstName" class="form-label">First Name</label>
+            <input type="text" id="firstName" name="firstName" class="form-control" [(ngModel)]="model.firstName" #firstName="ngModel" required />
+            <div *ngIf="firstName.invalid && (firstName.dirty || firstName.touched)" class="text-danger">
+              First Name is required.
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <label for="lastName" class="form-label">Last Name</label>
+            <input type="text" id="lastName" name="lastName" class="form-control" [(ngModel)]="model.lastName" #lastName="ngModel" required />
+            <div *ngIf="lastName.invalid && (lastName.dirty || lastName.touched)" class="text-danger">
+              Last Name is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-12">
+            <label for="position" class="form-label">Position</label>
+            <select id="position" name="position" class="form-control" [(ngModel)]="model.position" #position="ngModel" required>
+              <option *ngFor="let option of positionOptions" [value]="option.value">{{ option.label }}</option>
+            </select>
+            <div *ngIf="position.invalid && (position.dirty || position.touched)" class="text-danger">
+              Position is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-12">
+            <label for="company" class="form-label">Company</label>
+            <select id="company" name="company" class="form-control" [(ngModel)]="model.company" #company="ngModel" required>
+              <option *ngFor="let option of companyOptions" [value]="option.value">{{ option.label }}</option>
+            </select>
+            <div *ngIf="company.invalid && (company.dirty || company.touched)" class="text-danger">
+              Company is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-12 col-md-6 mb-3 mb-md-0">
+            <label for="business" class="form-label">Business</label>
+            <input type="text" id="business" name="business" class="form-control" [(ngModel)]="model.business" #business="ngModel" required />
+            <div *ngIf="business.invalid && (business.dirty || business.touched)" class="text-danger">
+              Business is required.
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <label for="employees" class="form-label">Employees</label>
+            <select id="employees" name="employees" class="form-control" [(ngModel)]="model.employees" #employees="ngModel" required>
+              <option *ngFor="let option of employeesOptions" [value]="option.value">{{ option.label }}</option>
+            </select>
+            <div *ngIf="employees.invalid && (employees.dirty || employees.touched)" class="text-danger">
+              Employees is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-12">
+            <button type="submit" class="btn btn-primary w-100" [disabled]="form.invalid">Submit</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+<!-- 
+<div class="container mx-auto ">
+  <div class="row justify-content-center" >
+    <div class="col-12 col-md-8 col-lg-6" class="shadow-lg bg-white p-5">
+      <form #form="ngForm" (ngSubmit)="onSubmit(form)"  novalidate>
+        <div class="row mb-3">
+          <h2 class="col-12">General Information</h2>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-12">
+            <label for="title" class="form-label">Title</label>
+            <select id="title" name="title" class="form-control" [(ngModel)]="model.title" #title="ngModel" required>
+              <option *ngFor="let option of titleOptions" [value]="option.value">{{ option.label }}</option>
+            </select>
+            <div *ngIf="title.invalid && (title.dirty || title.touched)" class="text-danger">
+              Title is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-6">
+            <label for="firstName" class="form-label">First Name</label>
+            <input type="text" id="firstName" name="firstName" class="form-control" [(ngModel)]="model.firstName" #firstName="ngModel" required />
+            <div *ngIf="firstName.invalid && (firstName.dirty || firstName.touched)" class="text-danger">
+              First Name is required.
+            </div>
+          </div>
+          <div class="col-6">
+            <label for="lastName" class="form-label">Last Name</label>
+            <input type="text" id="lastName" name="lastName" class="form-control" [(ngModel)]="model.lastName" #lastName="ngModel" required />
+            <div *ngIf="lastName.invalid && (lastName.dirty || lastName.touched)" class="text-danger">
+              Last Name is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-12">
+            <label for="position" class="form-label">Position</label>
+            <select id="position" name="position" class="form-control" [(ngModel)]="model.position" #position="ngModel" required>
+              <option *ngFor="let option of positionOptions" [value]="option.value">{{ option.label }}</option>
+            </select>
+            <div *ngIf="position.invalid && (position.dirty || position.touched)" class="text-danger">
+              Position is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-12">
+            <label for="company" class="form-label">Company</label>
+            <select id="company" name="company" class="form-control" [(ngModel)]="model.company" #company="ngModel" required>
+              <option *ngFor="let option of companyOptions" [value]="option.value">{{ option.label }}</option>
+            </select>
+            <div *ngIf="company.invalid && (company.dirty || company.touched)" class="text-danger">
+              Company is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-6">
+            <label for="business" class="form-label">Business</label>
+            <input type="text" id="business" name="business" class="form-control" [(ngModel)]="model.business" #business="ngModel" required />
+            <div *ngIf="business.invalid && (business.dirty || business.touched)" class="text-danger">
+              Business is required.
+            </div>
+          </div>
+          <div class="col-6">
+            <label for="employees" class="form-label">Employees</label>
+            <select id="employees" name="employees" class="form-control custom-form-control" [(ngModel)]="model.employees" #employees="ngModel" required>
+              <option *ngFor="let option of employeesOptions" [value]="option.value">{{ option.label }}</option>
+            </select>
+            <div *ngIf="employees.invalid && (employees.dirty || employees.touched)" class="text-danger">
+              Employees is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-12">
+            <button type="submit" class="btn btn-primary" [disabled]="form.invalid">Submit</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div> -->
+

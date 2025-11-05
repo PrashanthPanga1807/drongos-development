@@ -1,0 +1,30 @@
+<!-- <div>
+  <button *ngIf="!isEditing; else editTemplate" (click)="startEditing()" [type]="type" [ngStyle]="cssProperties">
+    {{ text || 'Enter text here' }}
+  </button>
+  <ng-template #editTemplate>
+    <button [type]="type" [ngStyle]="cssProperties">
+      <input [(ngModel)]="text" (blur)="saveText()" (keyup.enter)="saveText()" placeholder="Enter text here" />
+    </button>
+  </ng-template>
+</div> -->
+
+<!-- <button  [ngClass]="buttonClass">{{ label }}</button>
++ (data[0].buttonStretch ? ' btn-block' : '')" 
+-->
+
+<div class="button-container">
+  <button
+   [ngClass]="buttonClass + ' ' + data[0].Size"
+    [type]="data[0].type"
+    [disabled]="data[0].state === 'disabled'"
+    [style.color]="data[0].clr"
+    [style.backgroundColor]="data[0].bgClr"
+    (click)="data[0].action"
+  >
+    <i *ngIf="data[0].icon" class="{{data[0].icon}}"></i>
+    {{ data[0].lbl }}
+  </button>
+</div>
+
+

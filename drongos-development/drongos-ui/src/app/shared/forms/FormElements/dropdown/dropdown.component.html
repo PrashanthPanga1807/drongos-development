@@ -1,0 +1,36 @@
+<!-- <select name="cars" id="cars" [ngStyle]="cssProperties">
+    <option *ngFor="let selectOption of dropdownInstance.Option" [value]="selectOption">
+        {{ selectOption }}
+    </option>
+  </select> -->
+
+  <!-- <div>
+    perfectly working
+    <select name="dropdownInstance.name" id="dropdownInstance.id" [ngStyle]="cssProperties" (change)="onSelect($event)">
+        <option value="" disabled selected>Select an option</option> 
+        <option *ngFor="let selectOption of dropdownInstance.Option; let i = index" 
+                [value]="selectOption">
+            {{ selectOption }}
+        </option>
+    </select>
+
+    <div *ngIf="isEditing">
+        <input type="text" [(ngModel)]="editingText" 
+               (keydown.enter)="saveText()" 
+               (blur)="saveText()" 
+               placeholder="Edit option here" />
+    </div>
+</div> -->
+
+   <!-- @for(let selectOption of dropdownInstance.option;track item.iconLabel){
+        <option  [value]="selectoption">{{selectOption}}</option>
+    } -->
+
+
+    <select class="form-select" [(ngModel)]="data[0].slctdOpt"   [ngClass]="data[0].Size"  >
+        <option  selected disabled>{{data[0].slctdOpt}}</option>
+        <option *ngFor="let option of data[0].opts" [value]="option">
+          {{ option }}
+        </option>
+      </select>
+

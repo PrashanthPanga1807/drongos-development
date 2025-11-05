@@ -1,0 +1,74 @@
+<div class="container mx-auto p-3">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-10 col-lg-6 shadow-lg bg-white p-4 p-md-5">
+        <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)" novalidate>
+  
+          <div class="row mb-3 text-center">
+            <h2 class="col-12">Contact Us</h2>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col-12 col-md-6">
+              <div class="input-group">
+                <input id="firstName" name="firstName" type="text" class="form-control" placeholder="First Name" [(ngModel)]="model.firstname" #firstName="ngModel" [ngClass]="{'is-invalid': firstName.invalid && (firstName.dirty || firstName.touched)}" required>
+                <span class="input-group-text"><i class="fas fa-user"></i></span>
+              </div>
+              <div *ngIf="firstName.invalid && (firstName.dirty || firstName.touched)" class="text-danger">
+                First Name is required.
+              </div>
+            </div>
+  
+            <div class="col-12 col-md-6 mt-3 mt-md-0">
+              <div class="input-group">
+                <input id="lastName" name="lastName" type="text" class="form-control" placeholder="Last Name" [(ngModel)]="model.lastname" #lastName="ngModel" [ngClass]="{'is-invalid': lastName.invalid && (lastName.dirty || lastName.touched)}" required>
+                <span class="input-group-text"><i class="fas fa-id-card"></i></span>
+              </div>
+              <div *ngIf="lastName.invalid && (lastName.dirty || lastName.touched)" class="text-danger">
+                Last Name is required.
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col-12 col-md-6">
+              <div class="input-group">
+                <input id="email" name="email" type="email" class="form-control" placeholder="Your Email" [(ngModel)]="model.email" #email="ngModel" [ngClass]="{'is-invalid': email.invalid && (email.dirty || email.touched)}" required>
+                <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+              </div>
+              <div *ngIf="email.invalid && (email.dirty || email.touched)" class="text-danger">
+                A valid Email is required.
+              </div>
+            </div>
+  
+            <div class="col-12 col-md-6 mt-3 mt-md-0">
+              <div class="input-group">
+                <input id="phone" name="phone" type="text" class="form-control" placeholder="Your Phone" [(ngModel)]="model.phone" #phone="ngModel" [ngClass]="{'is-invalid': phone.invalid && (phone.dirty || phone.touched)}" required>
+                <span class="input-group-text"><i class="fas fa-phone"></i></span>
+              </div>
+              <div *ngIf="phone.invalid && (phone.dirty || phone.touched)" class="text-danger">
+                Phone number is required.
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col-12">
+              <div class="input-group">
+                <textarea id="message" name="message" class="form-control" rows="5" placeholder="Your Message" [(ngModel)]="model.message" #message="ngModel" [ngClass]="{'is-invalid': message.invalid && (message.dirty || message.touched)}" required></textarea>
+              </div>
+              <div *ngIf="message.invalid && (message.dirty || message.touched)" class="text-danger">
+                Message is required.
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary w-100" [disabled]="contactForm.invalid">Send Message</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  

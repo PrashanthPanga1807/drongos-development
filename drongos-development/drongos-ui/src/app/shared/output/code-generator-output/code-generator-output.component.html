@@ -1,0 +1,61 @@
+<div class="container shadow-lg bg-white p-5 fs-5">
+    <form #loginForm="ngForm" (ngSubmit)="onSubmit(loginForm)">
+        <div class="row">
+            <div class="col-md-3">
+                <div class="form-group p-2">
+                    <label [style.color]="'black'" [style.fontSize]="'16px'"
+                        [style.fontFamily]="'Arial'">Email</label>
+                </div>
+            </div>
+            <div class="col-md-9">
+                <div class="form-group p-2">
+                    <input type="text" class="form-control" placeholder="Enter text"
+                        [(ngModel)]="formData.email" name="email" #email="ngModel" required minLength="2"
+                        maxLength="50" pattern="^[a-zA-Z0-9_]+$">
+                    <div *ngIf="email.invalid && (email.touched || email.dirty)" class="alert alert-danger">
+                        <div *ngIf="email.errors?.['required']">This field is required</div>
+                        <div *ngIf="email.errors?.['minlength']">Field must be at least 2 characters
+                        </div>
+                        <div *ngIf="email.errors?.['maxlength']">Field cannot exceed 50 characters
+                        </div>
+                        <div *ngIf="email.errors?.['pattern']">Field must contain only letters, numbers,
+                            and underscores</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-3">
+                <div class="form-group p-2">
+                    <label [style.color]="'black'" [style.fontSize]="'16px'"
+                        [style.fontFamily]="'Arial'">Password</label>
+                </div>
+            </div>
+            <div class="col-md-9">
+                <div class="form-group p-2">
+                    <input type="text" class="form-control" placeholder="Enter text"
+                        [(ngModel)]="formData.password" name="password" #password="ngModel" required
+                        minLength="2" maxLength="50" pattern="^[a-zA-Z0-9_]+$">
+                    <div *ngIf="password.invalid && (password.touched || password.dirty)"
+                        class="alert alert-danger">
+                        <div *ngIf="password.errors?.['required']">This field is required</div>
+                        <div *ngIf="password.errors?.['minlength']">Field must be at least 2 characters
+                        </div>
+                        <div *ngIf="password.errors?.['maxlength']">Field cannot exceed 50 characters
+                        </div>
+                        <div *ngIf="password.errors?.['pattern']">Field must contain only letters, numbers,
+                            and underscores</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="form-group p-2">
+                    <button type="submit" class="btn btn-primary w-100" [disabled]="!loginForm.valid"
+                        [style.color]="'white'">Login</button>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>

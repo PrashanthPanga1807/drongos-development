@@ -1,0 +1,96 @@
+<div class="container mx-auto text-left">
+    <div class="row justify-content-center">
+      <div class="col-8 mt-5">
+        <form #registrationForm="ngForm" (ngSubmit)="onSubmit(registrationForm)" class="container shadow-lg bg-white p-5 fs-5">
+          <div class="row mb-3">
+            <div class="col-12">
+              <h1><u>Registration</u></h1><br>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col">
+              <input type="text" id="fullName" name="fullName" class="form-control p-3" ngModel #fullName="ngModel"
+                     required pattern="[A-Za-z ]+" placeholder="Enter your name" />
+              <div *ngIf="fullName.touched && fullName.invalid" class="text-danger">
+                <div *ngIf="fullName.errors?.['required']">Full Name is required.</div>
+                <div *ngIf="fullName.errors?.['pattern']">Full Name must contain only alphabets.</div>
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col">
+              <input type="email" id="email" placeholder="Enter your email" name="email" class="form-control p-3" ngModel #email="ngModel"
+                     required email />
+              <div *ngIf="email.touched && email.invalid" class="text-danger">
+                <div *ngIf="email.errors?.['required']">Email is required.</div>
+                <div *ngIf="email.errors?.['email']">Valid Email is required.</div>
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col-12 col-sm-6">
+              <input type="tel" id="phone" name="phone" placeholder="Enter your number" class="form-control p-3" ngModel #phone="ngModel"
+                     required pattern="^\d{10}$" />
+              <div *ngIf="phone.touched && phone.invalid" class="text-danger">
+                <div *ngIf="phone.errors?.['required']">Phone number is required.</div>
+                <div *ngIf="phone.errors?.['pattern']">Valid Phone number is required (10 digits).</div>
+              </div>
+            </div>
+  
+            <div class="col-12 col-sm-6">
+              <input type="date" id="dob" name="dob" placeholder="Enter your date of birth" class="form-control p-3" ngModel #dob="ngModel"
+                     required />
+              <div *ngIf="dob.touched && dob.invalid" class="text-danger">
+                <div *ngIf="dob.errors?.['required']">Date of birth is required.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col">
+              <input type="text" id="address" name="address" placeholder="Enter your address" class="form-control p-3" ngModel #address="ngModel"
+                     required />
+              <div *ngIf="address.touched && address.invalid" class="text-danger">
+                <div *ngIf="address.errors?.['required']">Address is required.</div>
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-3">
+            <div class="col-6">
+              <select id="country" name="country" class="form-control p-3" ngModel #country="ngModel" required>
+                <option value="">Select a country</option>
+                <option *ngFor="let country of countries" [value]="country">{{country}}</option>
+              </select>
+              <div *ngIf="country.touched && country.invalid" class="text-danger">
+                Country is required.
+              </div>
+            </div>
+  
+            <div class="col-6 mb-3">
+              <input type="text" id="postalCode" name="postalCode" placeholder="Enter your postal code" class="form-control p-3" ngModel #postalCode="ngModel"
+                     required pattern="^\d{5}$" />
+              <div *ngIf="postalCode.touched && postalCode.invalid" class="text-danger">
+                <div *ngIf="postalCode.errors?.['required']">Postal code is required.</div>
+                <div *ngIf="postalCode.errors?.['pattern']">Valid Postal code is required (5 digits).</div>
+              </div>
+            </div>
+          </div>
+  
+          <div class="row mb-2">
+            <div class="col-12">
+              <button type="submit" class="btn btn-secondary w-100 fs-4">Submit</button>
+            </div>
+          </div>
+  
+          <div *ngIf="submitted && registrationForm.valid" class="alert alert-success mt-3">
+            Form submitted successfully!
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  

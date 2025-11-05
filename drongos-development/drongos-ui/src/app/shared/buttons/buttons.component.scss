@@ -1,0 +1,12 @@
+$colorWhite : #fff;
+$colorBtn : #C12F5D;
+$colorClickedState : #E85B81;
+ 
+button {
+    border: none;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: $colorWhite;
+}

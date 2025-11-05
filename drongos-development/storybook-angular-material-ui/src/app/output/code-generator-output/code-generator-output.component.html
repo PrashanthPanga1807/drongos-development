@@ -1,0 +1,117 @@
+<div style="display: flex; align-items: center; justify-content: center; height: 100vh;">
+  <mat-card style="width: 80%; padding: 16px;" fxFlex="0 1 auto" fxFlex.xs="90%">
+    <form #userForm="ngForm" (ngSubmit)="onSubmit(userForm)" class="example-form">
+      <div fxLayout="row" fxLayoutAlign="center center" style="padding-bottom:10px;font-family: Trebuchet MS;font-size: 30px;font-weight: bold; color: black;text-align:center;">Class Registration</div>
+      <div fxLayout="row" fxLayoutAlign="center center" style="padding-bottom:20px; font-family: Trebuchet MS;font-size: 10px; color: #8c8c8c;text-align:center;">Fill out the form carefully for registration</div>
+      <div fxLayout="row" fxLayoutAlign="start start" style="padding-bottom:5px; font-family: Trebuchet MS;font-size: 17px; color: #050505;">Student Name</div>
+
+      <div fxLayout="row" fxLayoutAlign="space-between center" style="padding-bottom:5px;">
+        <mat-form-field style="width: 31%;" appearance="outline">
+          <input matInput type="text" name="firstName" [(ngModel)]="formData.firstName" placeholder="Enter text" required minlength="2" maxlength="50" pattern="^[a-zA-Z0-9_]+$" #firstName="ngModel">
+            <mat-error *ngIf="firstName.invalid && firstName.touched">
+              <span *ngIf="firstName.errors?.['required']">This field is required</span>
+              <span *ngIf="firstName.errors?.['minlength']">Minimum 2 characters</span>
+              <span *ngIf="firstName.errors?.['maxlength']">Maximum 50 characters</span>
+              <span *ngIf="firstName.errors?.['pattern']">Field must contain only letters, numbers, and underscores</span>
+            </mat-error>
+        </mat-form-field>
+
+        <mat-form-field style="width: 31%;" appearance="outline">
+          <input matInput type="text" name="middleName" [(ngModel)]="formData.middleName" placeholder="Enter text" required minlength="2" maxlength="50" pattern="^[a-zA-Z0-9_]+$" #middleName="ngModel">
+          <mat-error *ngIf="middleName.invalid && middleName.touched">
+              <span *ngIf="middleName.errors?.['required']">This field is required</span>
+              <span *ngIf="middleName.errors?.['minlength']">Minimum 2 characters</span>
+              <span *ngIf="middleName.errors?.['maxlength']">Maximum 50 characters</span>
+              <span *ngIf="middleName.errors?.['pattern']">Field must contain only letters, numbers, and underscores</span>
+            </mat-error>
+        </mat-form-field>
+
+        <mat-form-field style="width: 31%;" appearance="outline">
+          <input matInput type="text" name="lastName" [(ngModel)]="formData.lastName" placeholder="Enter text" required minlength="2" maxlength="50" pattern="^[a-zA-Z0-9_]+$" #lastName="ngModel">
+          <mat-error *ngIf="lastName.invalid && lastName.touched">
+              <span *ngIf="lastName.errors?.['required']">This field is required</span>
+              <span *ngIf="lastName.errors?.['minlength']">Minimum 2 characters</span>
+              <span *ngIf="lastName.errors?.['maxlength']">Maximum 50 characters</span>
+              <span *ngIf="lastName.errors?.['pattern']">Field must contain only letters, numbers, and underscores</span>
+            </mat-error>
+        </mat-form-field>
+      </div>
+
+      <div fxLayout="row" fxLayoutAlign="space-between start" style="padding-bottom:20px;">
+        <div fxFlex="33.33%" style="font-family: Trebuchet MS;font-size: 10px; color: #6f6d6d; text-align:left;">First Name</div>
+        <div fxFlex="33.33%" style="font-family: Trebuchet MS;font-size: 10px; color: #6f6d6d; text-align:left;">Middle Name</div>
+        <div fxFlex="33.33%" style="font-family: Trebuchet MS;font-size: 10px; color: #6f6d6d; text-align:left;">Last Name</div>
+      </div>
+
+      <div fxLayout="row" fxLayoutAlign="space-between start" style="padding-bottom:5px;">
+        <div fxFlex="50%" style="font-family: Trebuchet MS;font-size: 17px; color: #1a1919; text-align:left;">Gender</div>
+        <div fxFlex="50%" style="font-family: Trebuchet MS;font-size: 17px; color: #1a1919; text-align:left;">Student E-mail</div>
+      </div>
+
+      <div fxLayout="row" fxLayoutAlign="space-between center" style="padding-bottom:5px;">
+        <mat-form-field style="width: 48%;" appearance="outline">
+          <mat-select name="gender" [(ngModel)]="formData.gender" placeholder="Select an option" required #gender="ngModel">
+            <mat-option value="Male">Male</mat-option>
+            <mat-option value="Female">Female</mat-option>
+            <mat-option value="Other">Other</mat-option>
+          </mat-select>
+          <mat-error *ngIf="gender.invalid && gender.touched">This field is required</mat-error>
+        </mat-form-field>
+
+
+        <mat-form-field style="width: 48%;" appearance="outline">
+          <input matInput type="email" name="studentEmail" [(ngModel)]="formData.studentEmail" placeholder="Place Holder" required minlength="5" maxlength="50" pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" #studentEmail="ngModel">
+          <mat-error *ngIf="studentEmail.invalid && studentEmail.touched">
+              <span *ngIf="studentEmail.errors?.['required']">This field is required</span>
+              <span *ngIf="studentEmail.errors?.['minlength']">Minimum 5 characters</span>
+              <span *ngIf="studentEmail.errors?.['maxlength']">Maximum 50 characters</span>
+              <span *ngIf="studentEmail.errors?.['pattern']">Invalid email format</span>
+            </mat-error>
+        </mat-form-field>
+      </div>
+
+
+      <div fxLayout="row" fxLayoutAlign="space-between start" style="padding-bottom:20px;">
+        <div fxFlex="50%" style="height:1px;"></div>
+        <div fxFlex="50%" style="font-family: Trebuchet MS;font-size: 10px; color: #656161; text-align:left;">example&#64;example.com</div>
+      </div>
+
+      <div fxLayout="row" fxLayoutAlign="space-between start" style="padding-bottom:5px;">
+        <div fxFlex="50%" style="font-family: Trebuchet MS;font-size: 10px; color: #1a1919; text-align:left;">Student ID</div>
+        <div fxFlex="50%" style="font-family: Trebuchet MS;font-size: 10px; color: #1a1919; text-align:left;">List of Classes</div>
+      </div>
+
+
+      <div fxLayout="row" fxLayoutAlign="space-between center" style="padding-bottom:15px;">
+<mat-form-field style="width:48%;" appearance="outline">
+          <input matInput type="text" name="studentId" [(ngModel)]="formData.studentId" placeholder="Enter text" required minlength="2" maxlength="50" pattern="^[a-zA-Z0-9_]+$" #studentId="ngModel">
+          <mat-error *ngIf="studentId.invalid && studentId.touched">
+              <span *ngIf="studentId.errors?.['required']">This field is required</span>
+              <span *ngIf="studentId.errors?.['minlength']">Minimum 2 characters</span>
+              <span *ngIf="studentId.errors?.['maxlength']">Maximum 50 characters</span>
+              <span *ngIf="studentId.errors?.['pattern']">Field must contain only letters, numbers, and underscores</span>
+            </mat-error>
+        </mat-form-field>
+        <mat-form-field style="width: 48%;" appearance="outline">
+          <mat-select name="listOfClasses" [(ngModel)]="formData.listOfClasses" placeholder="Select an option" required #listOfClasses="ngModel">
+            <mat-option value="1">1</mat-option>
+            <mat-option value="2">2</mat-option>
+            <mat-option value="3">3</mat-option>
+            <mat-option value="4">4</mat-option>
+            <mat-option value="5">5</mat-option>
+          </mat-select>
+          <mat-error *ngIf="listOfClasses.invalid && listOfClasses.touched">This field is required</mat-error>
+        </mat-form-field>
+
+      </div>
+
+
+      <div fxLayout="row" fxLayoutAlign="center center" style="padding-top:10px;">
+        <button mat-raised-button color="primary" type="submit" [disabled]="!userForm.valid" style="background-color:#7717ab; color:#121212;" >Submit</button>
+      </div>
+
+
+
+    </form>
+  </mat-card>
+</div>

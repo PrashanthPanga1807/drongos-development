@@ -1,0 +1,41 @@
+<div class="container d-flex justify-content-center align-items-center min-vh-100"> 
+    <div class="card p-4 shadow-sm" style="max-width: 400px; width: 100%;">
+      <h3 class="text-center mb-4">Login</h3>
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" novalidate>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input
+            type="email"
+            id="email"
+            formControlName="email"
+            class="form-control"
+            placeholder="Enter your email"
+            [ngClass]="{ 'is-invalid': f['email'].invalid && f['email'].touched }"
+          />
+          <div *ngIf="f['email'].invalid && f['email'].touched" class="invalid-feedback">
+            <div *ngIf="f['email'].errors?.['required']">Email is required.</div>
+            <div *ngIf="f['email'].errors?.['email']">Invalid email format.</div>
+          </div>
+        </div>
+  
+        <div class="mb-3">
+          <label for="password" class="form-label">Password</label>
+          <input
+            type="password"
+            id="password"
+            formControlName="password"
+            class="form-control"
+            placeholder="Enter your password"
+            [ngClass]="{ 'is-invalid': f['password'].invalid && f['password'].touched }"
+          />
+          <div *ngIf="f['password'].invalid && f['password'].touched" class="invalid-feedback">
+            <div *ngIf="f['password'].errors?.['required']">Password is required.</div>
+            <div *ngIf="f['password'].errors?.['minlength']">Password must be at least 6 characters long.</div>
+          </div>
+        </div>
+  
+        <button type="submit" class="btn btn-primary w-100" [disabled]="loginForm.invalid">Submit</button>
+      </form>
+    </div>
+  </div>
+  

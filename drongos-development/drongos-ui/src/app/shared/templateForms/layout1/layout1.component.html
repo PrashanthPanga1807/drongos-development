@@ -1,0 +1,86 @@
+<div class="bg-light-skyblue py-5">
+    <div class="row justify-content-center">
+      <div class="col">
+        <form #registrationForm="ngForm" (ngSubmit)="onSubmit(registrationForm)" class="container shadow-lg bg-white p-0">
+          <div class="row mb-0">
+            <div class="col-12">
+              <h3 class="bg-primary text-white text-center p-3 m-0">Registration Form</h3>
+            </div>
+          </div>
+          <div class="p-4">
+            <div class="row mb-4">
+              <div class="col">
+                <label for="firstName" class="form-label">First Name</label>
+                <input type="text" id="firstName" name="firstName" class="form-control" ngModel #firstName="ngModel" 
+                       required pattern="[A-Za-z ]+" />
+                <div *ngIf="firstName.touched && firstName.invalid" class="text-danger">
+                  <div *ngIf="firstName.errors?.['required']">First Name is required.</div>
+                  <div *ngIf="firstName.errors?.['pattern']">First Name must contain only alphabets.</div>
+                </div>
+              </div>
+              <div class="col">
+                <label for="lastName" class="form-label">Last Name</label>
+                <input type="text" id="lastName" name="lastName" class="form-control" ngModel #lastName="ngModel" 
+                       required pattern="[A-Za-z ]+" />
+                <div *ngIf="lastName.touched && lastName.invalid" class="text-danger">
+                  <div *ngIf="lastName.errors?.['required']">Last Name is required.</div>
+                  <div *ngIf="lastName.errors?.['pattern']">Last Name must contain only alphabets.</div>
+                </div>
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" name="email" class="form-control" ngModel #email="ngModel" required email />
+                <div *ngIf="email.touched && email.invalid" class="text-danger">
+                  <div *ngIf="email.errors?.['required']">Email Address is required.</div>
+                  <div *ngIf="email.errors?.['email']">Valid Email is required.</div>
+                </div>
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col">
+                <label for="phone" class="form-label">Phone</label>
+                <input type="tel" id="phone" name="phone" class="form-control" ngModel #phone="ngModel" required pattern="^\d{10}$" />
+                <div *ngIf="phone.touched && phone.invalid" class="text-danger">
+                  <div *ngIf="phone.errors?.['required']">Phone number is required.</div>
+                  <div *ngIf="phone.errors?.['pattern']">Valid Phone number is required (10 digits).</div>
+                </div>
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col">
+                <label for="city" class="form-label">City</label>
+                <select id="city" name="city" class="form-control" ngModel #city="ngModel" required>
+                  <option value="">Select a city</option>
+                  <option *ngFor="let city of cities" [value]="city">{{city}}</option>
+                </select>
+                <div *ngIf="city.touched && city.invalid" class="text-danger">
+                  City is required.
+                </div>
+              </div>
+              <div class="col">
+                <label for="country" class="form-label">Country</label>
+                <select id="country" name="country" class="form-control" ngModel #country="ngModel" required>
+                  <option value="">Select a country</option>
+                  <option *ngFor="let country of countries" [value]="country">{{country}}</option>
+                </select>
+                <div *ngIf="country.touched && country.invalid" class="text-danger">
+                  Country is required.
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary w-100">Get Started</button>
+              </div>
+            </div>
+            <div *ngIf="submitted" class="alert alert-success mt-3" role="alert">
+              Form submitted successfully!
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  

@@ -1,0 +1,22 @@
+<div *ngFor="let prop of cssProperties | keyvalue; trackBy: trackByKey" class="css-editor">
+    <label class="css-label">{{ prop.key | titlecase }}</label>
+ 
+    <ng-container *ngIf="isColorProperty(prop.key); else defaultInput">
+      <div class="color-picker-container">
+        <input [ngModel]="getCssProperty(prop.key)"
+               (ngModelChange)="updateProperty(prop.key, $event)"
+               class="css-input color-input" />
+        <input type="color"
+               [ngModel]="getCssProperty(prop.key)"
+               (ngModelChange)="updateColorProperty(prop.key, $event)"
+               class="color-picker" />
+      </div>
+    </ng-container>
+ 
+    <ng-template #defaultInput>
+      <input [ngModel]="getCssProperty(prop.key)"
+             (ngModelChange)="updateProperty(prop.key, $event)"
+             class="css-input" />
+    </ng-template>
+  </div>
+  <hr>

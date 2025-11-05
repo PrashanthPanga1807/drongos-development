@@ -1,0 +1,152 @@
+<div class="container mt-5 p-4 shadow">
+    <h1 class="text-center mb-4"><u>Job Application Form</u></h1>
+    <form (ngSubmit)="onSubmit(applicationForm)" #applicationForm="ngForm" novalidate class="fs-5 p-4">
+  
+      <!-- Full Name -->
+      <div class="row mb-3">
+        <label for="fullName" class="col-sm-4 col-form-label">Full Name</label>
+        <div class="col-sm-8">
+          <input
+            type="text"
+            class="form-control"
+            id="fullName"
+            [(ngModel)]="application.fullName"
+            name="fullName"
+            required
+            pattern="[A-Za-z\s]+"
+            #fullName="ngModel"
+          />
+          <div *ngIf="fullName.invalid && (fullName.dirty || fullName.touched)" class="text-danger">
+            <div *ngIf="fullName.errors?.['required']">Full Name is required.</div>
+            <div *ngIf="fullName.errors?.['pattern']">Full Name can only contain alphabets and spaces.</div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Email -->
+      <div class="row mb-3">
+        <label for="email" class="col-sm-4 col-form-label">Email</label>
+        <div class="col-sm-8">
+          <input
+            type="email"
+            class="form-control"
+            id="email"
+            [(ngModel)]="application.email"
+            name="email"
+            required
+            email
+            #email="ngModel"
+          />
+          <div *ngIf="email.invalid && (email.dirty || email.touched)" class="text-danger">
+            <div *ngIf="email.errors?.['required']">Email is required.</div>
+            <div *ngIf="email.errors?.['email']">Please enter a valid email address.</div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Phone Number -->
+      <div class="row mb-3">
+        <label for="phone" class="col-sm-4 col-form-label">Phone Number</label>
+        <div class="col-sm-8">
+          <input
+            type="tel"
+            class="form-control"
+            id="phone"
+            [(ngModel)]="application.phone"
+            name="phone"
+            required
+            pattern="[0-9]{10}"
+            #phone="ngModel"
+          />
+          <div *ngIf="phone.invalid && (phone.dirty || phone.touched)" class="text-danger">
+            <div *ngIf="phone.errors?.['required']">Phone number is required.</div>
+            <div *ngIf="phone.errors?.['pattern']">Phone number must be 10 digits long.</div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Position Applied For -->
+      <div class="row mb-3">
+        <label for="position" class="col-sm-4 col-form-label">Position Applied For</label>
+        <div class="col-sm-8">
+          <input
+            type="text"
+            class="form-control"
+            id="position"
+            [(ngModel)]="application.position"
+            name="position"
+            required
+            #position="ngModel"
+          />
+          <div *ngIf="position.invalid && (position.dirty || position.touched)" class="text-danger">
+            <div *ngIf="position.errors?.['required']">Position is required.</div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Resume -->
+      <div class="row mb-3">
+        <label for="resume" class="col-sm-4 col-form-label">Resume</label>
+        <div class="col-sm-8">
+          <input
+            type="file"
+            class="form-control"
+            id="resume"
+            [(ngModel)]="application.resume"
+            name="resume"
+            required
+            #resume="ngModel"
+          />
+          <div *ngIf="resume.invalid && (resume.dirty || resume.touched)" class="text-danger">
+            <div *ngIf="resume.errors?.['required']">Resume is required.</div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Cover Letter -->
+      <div class="row mb-3">
+        <label for="coverLetter" class="col-sm-4 col-form-label">Cover Letter</label>
+        <div class="col-sm-8">
+          <textarea
+            class="form-control"
+            id="coverLetter"
+            [(ngModel)]="application.coverLetter"
+            name="coverLetter"
+            rows="4"
+            #coverLetter="ngModel"
+          ></textarea>
+        </div>
+      </div>
+  
+      <!-- Agree to Terms -->
+      <div class="row mb-4">
+        <div class="col-sm-4"></div>
+        <div class="col-sm-8">
+          <div class="form-check">
+            <input
+              class="form-check-input"
+              type="checkbox"
+              id="agree"
+              [(ngModel)]="application.agree"
+              name="agree"
+              required
+              #agree="ngModel"
+            />
+            <label class="form-check-label" for="agree">I agree to the terms and conditions</label>
+          </div>
+          <div *ngIf="agree.invalid && (agree.dirty || agree.touched)" class="text-danger">
+            <div *ngIf="agree.errors?.['required']">You must agree to the terms before submitting.</div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Submit Button -->
+      <div class="row">
+        <div class="col-sm-4"></div>
+        <div class="col-sm-8">
+          <button type="submit" class="btn btn-primary fs-5" [disabled]="applicationForm.invalid">Submit Application</button>
+        </div>
+      </div>
+    </form>
+  </div>
+  

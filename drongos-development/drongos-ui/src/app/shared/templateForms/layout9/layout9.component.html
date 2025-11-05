@@ -1,0 +1,264 @@
+<div class="container mx-auto p-3">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-10 col-lg-6 shadow-lg bg-white p-4 p-md-5">
+      <form #layoutForm="ngForm" (ngSubmit)="onSubmit(layoutForm)" novalidate>
+
+        <div class="row mb-3 text-center">
+          <h2 class="col-12">Register</h2>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-12 col-md-6 mb-3 mb-md-0">
+            <div class="input-group">
+              <input id="fullName" name="fullName" type="text" class="form-control" placeholder="Full Name" [(ngModel)]="model.fullName" #fullName="ngModel" [ngClass]="{'is-invalid': fullName.invalid && (fullName.dirty || fullName.touched)}" required>
+            </div>
+            <div *ngIf="fullName.invalid && (fullName.dirty || fullName.touched)" class="text-danger">
+              Full Name is required.
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="input-group">
+              <input id="lastName" name="lastName" type="text" class="form-control" placeholder="Last Name" [(ngModel)]="model.lastName" #lastName="ngModel" [ngClass]="{'is-invalid': lastName.invalid && (lastName.dirty || lastName.touched)}" required>
+            </div>
+            <div *ngIf="lastName.invalid && (lastName.dirty || lastName.touched)" class="text-danger">
+              Last Name is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-12">
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-user"></i></span>
+              <input id="userName" name="userName" type="text" class="form-control" placeholder="UserName" [(ngModel)]="model.userName" #userName="ngModel" [ngClass]="{'is-invalid': userName.invalid && (userName.dirty || userName.touched)}" required>
+            </div>
+            <div *ngIf="userName.invalid && (userName.dirty || userName.touched)" class="text-danger">
+              UserName is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-12">
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+              <input id="email" name="email" type="email" class="form-control" placeholder="Email Address" [(ngModel)]="model.email" #email="ngModel" [ngClass]="{'is-invalid': email.invalid && (email.dirty || email.touched)}" required>
+            </div>
+            <div *ngIf="email.invalid && (email.dirty || email.touched)" class="text-danger">
+              A valid Email Address is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-12">
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-lock"></i></span>
+              <input id="password" name="password" type="password" class="form-control" placeholder="Password" [(ngModel)]="model.password" #password="ngModel" [ngClass]="{'is-invalid': password.invalid && (password.dirty || password.touched)}" required minlength="6">
+            </div>
+            <div *ngIf="password.invalid && (password.dirty || password.touched)" class="text-danger">
+              Password is required (at least 6 characters).
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-12">
+            <div class="form-check">
+              <input id="terms" name="terms" type="checkbox" class="form-check-input" [(ngModel)]="model.terms" #terms="ngModel" [ngClass]="{'is-invalid': terms.invalid && (terms.dirty || terms.touched)}" required>
+              <label for="terms" class="form-check-label">I agree to terms and conditions</label>
+            </div>
+            <!-- Uncomment if you want to show an error message for Terms -->
+            <!-- <div *ngIf="terms.invalid && (terms.dirty || terms.touched)" class="invalid-feedback">
+              You must agree to the terms and conditions.
+            </div> -->
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-12">
+            <button type="submit" class="btn btn-primary w-100" [disabled]="layoutForm.invalid">Create Account</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- <div class="container mx-auto text-center shadow-lg p-3 mb-5 bg-white justify-content-center">
+  <div class="row justify-content-center ">
+    <div class="col-12 col-md-8 col-lg-6">
+      <form #layoutForm="ngForm" (ngSubmit)="onSubmit(layoutForm)" novalidate>
+        
+        <div class="row mb-3">
+          <h2 class="col-12">Register</h2>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-6">
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-user"></i></span>
+              <input id="fullName" name="fullName" type="text" class="form-control" placeholder="Full Name" [(ngModel)]="model.fullName" #fullName="ngModel" [ngClass]="{'is-invalid': fullName.invalid && (fullName.dirty || fullName.touched)}" required>
+            </div>
+            <div class="invalid-feedback" *ngIf="fullName.invalid && (fullName.dirty || fullName.touched)">
+              Full Name is required.
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-user"></i></span>
+              <input id="lastName" name="lastName" type="text" class="form-control" placeholder="Last Name" [(ngModel)]="model.lastName" #lastName="ngModel" [ngClass]="{'is-invalid': lastName.invalid && (lastName.dirty || lastName.touched)}" required>
+            </div>
+            <div class="invalid-feedback" *ngIf="lastName.invalid && (lastName.dirty || lastName.touched)">
+              Last Name is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-12">
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-user"></i></span>
+              <input id="userName" name="userName" type="text" class="form-control" placeholder="UserName" [(ngModel)]="model.userName" #userName="ngModel" [ngClass]="{'is-invalid': userName.invalid && (userName.dirty || userName.touched)}" required>
+            </div>
+            <div class="invalid-feedback" *ngIf="userName.invalid && (userName.dirty || userName.touched)">
+              UserName is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-12">
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+              <input id="email" name="email" type="email" class="form-control" placeholder="Email Address" [(ngModel)]="model.email" #email="ngModel" [ngClass]="{'is-invalid': email.invalid && (email.dirty || email.touched)}" required>
+            </div>
+            <div class="invalid-feedback" *ngIf="email.invalid && (email.dirty || email.touched)">
+              A valid Email Address is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-12">
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-lock"></i></span>
+              <input id="password" name="password" type="password" class="form-control" placeholder="Password" [(ngModel)]="model.password" #password="ngModel" [ngClass]="{'is-invalid': password.invalid && (password.dirty || password.touched)}" required minlength="6">
+            </div>
+            <div class="invalid-feedback" *ngIf="password.invalid && (password.dirty || password.touched)">
+              Password is required (at least 6 characters).
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-6">
+            <div class="form-check">
+              <input id="terms" name="terms" type="checkbox" class="form-check-input" [(ngModel)]="model.terms" #terms="ngModel" [ngClass]="{'is-invalid': terms.invalid && (terms.dirty || terms.touched)}" required>
+              <label for="terms" class="form-check-label">I agree to terms and conditions</label>
+              <div class="invalid-feedback" *ngIf="terms.invalid && (terms.dirty || terms.touched)">
+                You must agree to the terms and conditions.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-12">
+            <button type="submit" class="btn btn-primary" [disabled]="layoutForm.invalid">Create Account</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div> -->
+
+
+
+<!-- <div class="container-fluid d-flex justify-content-center align-items-center" style="height: 100vh;">
+  <div class="row w-100" style="max-width: 450px;">
+    <div class="col p-5 bg-white shadow-lg rounded">
+      <h3 class="mb-4 text-primary">General Information</h3>
+      <form #form="ngForm" (ngSubmit)="onSubmit(form)" novalidate>
+        <div class="form-group mb-4">
+          <label for="title" class="form-label">Title</label>
+          <select class="form-control border-0 border-bottom custom-focus" id="title" name="title" ngModel required>
+            <option value="" disabled selected>Select Title</option>
+            <option value="Mr">Mr</option>
+            <option value="Ms">Ms</option>
+            <option value="Mrs">Mrs</option>
+            <option value="Dr">Dr</option>
+          </select>
+          <div class="invalid-feedback" *ngIf="form.submitted && !form.controls.title?.['valid']">
+            Title is required.
+          </div>
+        </div>
+
+        <div class="form-row mb-4">
+          <div class="col">
+            <label for="firstName" class="form-label">First Name</label>
+            <input type="text" class="form-control border-0 border-bottom custom-focus" id="firstName" name="firstName" ngModel required>
+            <div class="invalid-feedback" *ngIf="form.submitted && !form.controls.firstName?.['valid']">
+              First Name is required.
+            </div>
+          </div>
+          <div class="col">
+            <label for="lastName" class="form-label">Last Name</label>
+            <input type="text" class="form-control border-0 border-bottom custom-focus" id="lastName" name="lastName" ngModel required>
+            <div class="invalid-feedback" *ngIf="form.submitted && !form.controls.lastName?.['valid']">
+              Last Name is required.
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group mb-4">
+          <label for="position" class="form-label">Position</label>
+          <select class="form-control border-0 border-bottom custom-focus" id="position" name="position" ngModel required>
+            <option value="" disabled selected>Select Position</option>
+            <option value="Manager">Manager</option>
+            <option value="Developer">Developer</option>
+            <option value="Designer">Designer</option>
+          </select>
+          <div class="invalid-feedback" *ngIf="form.submitted && !form.controls.position?.['valid']">
+            Position is required.
+          </div>
+        </div>
+
+        <div class="form-group mb-4">
+          <label for="company" class="form-label">Company</label>
+          <input type="text" class="form-control border-0 border-bottom custom-focus" id="company" name="company" ngModel required>
+          <div class="invalid-feedback" *ngIf="form.submitted && !form.controls.company?.['valid']">
+            Company is required.
+          </div>
+        </div>
+
+        <div class="form-row mb-4">
+          <div class="col">
+            <label for="business" class="form-label">Business Arena</label>
+            <input type="text" class="form-control border-0 border-bottom custom-focus" id="business" name="business" ngModel required>
+            <div class="invalid-feedback" *ngIf="form.submitted && !form.controls.business?.['valid']">
+              Business Arena is required.
+            </div>
+          </div>
+          <div class="col">
+            <label for="employees" class="form-label">Employees</label>
+            <select class="form-control border-0 border-bottom custom-focus" id="employees" name="employees" ngModel required >
+              <option value="" disabled selected>Employees</option>
+              <option value="1-10">1-10</option>
+              <option value="11-50">11-50</option>
+              <option value="51-200">51-200</option>
+              <option value="200+">200+</option>
+            </select>
+            <div class="invalid-feedback" *ngIf="form.submitted && !form.controls.employees?.['valid']">
+              Employees is required.
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100" [disabled]="form.invalid">Submit</button>
+      </form>
+    </div>
+  </div>
+</div> -->

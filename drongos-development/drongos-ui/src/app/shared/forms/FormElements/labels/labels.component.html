@@ -1,0 +1,44 @@
+<!-- <div>
+    <label *ngIf="!isEditing; else editTemplate" (click)="startEditing()" [ngStyle]="cssProperties">
+        {{ text || 'Enter text here' }}
+    </label>
+    <ng-template #editTemplate>
+        <input type="text" [(ngModel)]="text" (keydown.enter)="saveText()" (blur)="saveText()"
+            placeholder="Enter text here" />
+    </ng-template>
+</div> -->
+
+<div
+  class="label-container"
+  [ngStyle]="{
+    'font-size': data[0].fntSz + 'px',
+    'font-weight': data[0].fntWt,
+    'font-style': data[0].fntStl,
+    'font-family': data[0].fntFam,
+    color: data[0].clr
+  }"
+>
+  <label>{{ data[0].lbl }}</label>
+</div>
+
+<!-- 
+<label *ngIf="!field.editingLabel">{{ field.label }}
+    <i (click)="startEditing(field)" class="fa-solid fa-pencil"></i></label>
+  <input *ngIf="field.editingLabel" [(ngModel)]="field.label" (blur)="stopEditing(field)"
+    (keyup.enter)="stopEditing(field)" class="form-control form-control-sm"> -->
+
+<!-- <div class="mb-2">
+    <label >{{ text }}
+      <i (click)="startEditing()" class="fa-solid fa-pencil"></i>
+    </label>
+      <ng-template #editTemplate>
+      <input  [(ngModel)]="text" (keydown.enter)="saveText()" (blur)="saveText()" class="form-control form-control-sm">
+    </ng-template>
+</div> -->
+
+<!-- 
+perfectly working -->
+<!-- <label *ngIf="!isEditing">{{ text }}
+  <i (click)="startEditing()" class="fa-solid fa-pencil"></i>
+</label>
+<input *ngIf="isEditing" [(ngModel)]="text" (blur)="stopEditing()" (keyup.enter)="stopEditing()" class="form-control form-control-sm"> -->

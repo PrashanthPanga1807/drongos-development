@@ -1,0 +1,14 @@
+<div class="range-slider-container">
+    <input
+     type="range"
+     [min]="data[0].minVal"
+     [max]="data[0].maxVal"
+     [step]="data[0].step"
+     [(ngModel)]="data[0].val"
+     [ngClass]="data[0].Size"
+     [disabled]="data[0].state === 'disabled'"
+     (change)="data[0].action"
+   />
+   <span>{{ data[0].val }}</span>
+ </div>
+ 

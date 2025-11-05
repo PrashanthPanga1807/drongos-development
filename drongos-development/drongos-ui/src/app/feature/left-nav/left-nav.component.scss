@@ -1,0 +1,11 @@
+.custom-scroll {
+  max-height: 300px; 
+  overflow-y: auto; 
+  overflow-x: hidden; 
+}
+.form-element {
+  cursor: pointer;
+}
+.text-not-selectable{
+  user-select: none;
+}

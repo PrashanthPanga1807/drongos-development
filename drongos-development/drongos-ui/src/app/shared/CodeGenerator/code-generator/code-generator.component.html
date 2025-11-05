@@ -1,0 +1,88 @@
+<div class="container mt-4">
+  <h1>Layout Generator</h1>
+  <textarea class="form-control mb-3" [(ngModel)]="jsonInput" placeholder="Enter JSON data here" rows="5"></textarea>
+  <button class="btn btn-primary mb-3" (click)="generateLayout()" [disabled]="isLoading">Generate Form</button>
+
+  <div *ngIf="isLoading" class="d-flex flex-column justify-content-center align-items-center">
+    <span class="spinner-border text-primary p-2" role="status" aria-hidden="true" style="width: 2rem; height: 2rem;"></span>
+    <div class="text-primary lh-lg mt-1" style="font-size: 1.5rem;">Generating Code</div>
+  </div>
+  
+
+  <div *ngIf="error" class="alert alert-danger">
+    {{ error }}
+  </div>
+
+  <div class="container mt-4"  *ngIf="!isLoading && !error && (htmlCode || cssCode || tsCode || tsxCode)">
+    <ul class="nav nav-tabs d-flex justify-content-between align-items-center" id="codeTab" role="tablist">
+      <div class="d-flex w-100 justify-content-between align-items-center">
+        <!-- Tabs (HTML, CSS, TypeScript, TSX) -->
+        <div class="d-flex">
+          <!-- HTML Tab -->
+        <li *ngIf="htmlCode" class="nav-item d-inline-block" role="presentation"> <!-- Modified -->
+          <button class="nav-link" [class.active]="activeTab === 'html'" (click)="setActiveTab('html')" id="html-tab" type="button" role="tab" aria-controls="html-tab-pane" aria-selected="true">HTML</button>
+        </li>
+          <!-- CSS Tab -->
+        <li *ngIf="cssCode" class="nav-item d-inline-block" role="presentation"> <!-- Modified -->
+          <button class="nav-link" [class.active]="activeTab === 'css'" (click)="setActiveTab('css')" id="css-tab" type="button" role="tab" aria-controls="css-tab-pane" aria-selected="false">CSS</button>
+        </li>
+
+        <!-- TypeScript Tab -->
+        <li *ngIf="tsCode" class="nav-item d-inline-block" role="presentation"> <!-- Modified -->
+          <button class="nav-link" [class.active]="activeTab === 'ts'" (click)="setActiveTab('ts')" id="ts-tab" type="button" role="tab" aria-controls="ts-tab-pane" aria-selected="false">TypeScript</button>
+        </li>
+
+        <!-- TSX Tab -->
+        <li *ngIf="tsxCode" class="nav-item d-inline-block" role="presentation"> <!-- Modified -->
+          <button class="nav-link" [class.active]="activeTab === 'tsx'" (click)="setActiveTab('tsx')" id="tsx-tab" type="button" role="tab" aria-controls="tsx-tab-pane" aria-selected="false">TSX Code</button>
+        </li>
+        </div>
+  
+        <!-- Right-aligned Toast Notification and Action Buttons -->
+        <div class="d-flex align-items-center">
+          <!-- Toast Notification -->
+          <div class="toast-container position-relative  top-0 end-4 " style="z-index: 1050" *ngIf="showToast">
+            <div class="toast align-items-center text-bg-success border-0 show" role="alert" aria-live="assertive" aria-atomic="true">
+              <div class="d-flex">
+                <div class="toast-body">
+                  {{ copyMessage }}
+                </div>
+                <button type="button" class="btn-close me-2 m-auto" (click)="showToast = false" aria-label="Close"></button>
+              </div>
+            </div>
+          </div>
+  
+          <!-- Action Buttons -->
+          <div class="d-flex ms-3">
+            <!-- Copy Button -->
+            <button class="btn btn-secondary ms-2" (click)="copyActiveTabContent()">
+              <i class="fa fa-copy"></i> Copy
+            </button>
+            
+            <!-- Run Code Button -->
+            <button class="btn btn-secondary ms-2" (click)="runCode()">
+              Run Code&nbsp;&nbsp;<i class="fas fa-person-running"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </ul>
+  
+    <!-- Tab Content -->
+    <div class="tab-content" id="codeTabContent">
+      <div class="tab-pane fade" [class.show]="activeTab === 'html'" [class.active]="activeTab === 'html'" id="html-tab-pane" role="tabpanel" aria-labelledby="html-tab" tabindex="0">
+        <pre class="mt-3"><code>{{ htmlCode }}</code></pre>
+      </div>
+      <div class="tab-pane fade" [class.show]="activeTab === 'css'" [class.active]="activeTab === 'css'" id="css-tab-pane" role="tabpanel" aria-labelledby="css-tab" tabindex="0">
+        <pre class="mt-3"><code>{{ cssCode }}</code></pre>
+      </div>
+      <div class="tab-pane fade" [class.show]="activeTab === 'ts'" [class.active]="activeTab === 'ts'" id="ts-tab-pane" role="tabpanel" aria-labelledby="ts-tab" tabindex="0">
+        <pre class="mt-3"><code>{{ tsCode }}</code></pre>
+      </div>
+      <div class="tab-pane fade" [class.show]="activeTab === 'tsx'" [class.active]="activeTab === 'tsx'" id="tsx-tab-pane" role="tabpanel" aria-labelledby="tsx-tab" tabindex="0">
+        <pre class="mt-3"><code>{{ tsxCode }}</code></pre>
+      </div>
+    </div>
+  </div>
+  
+</div>

@@ -1,0 +1,14 @@
+<!-- <textarea [ngStyle]="cssProperties" [name]="name" [placeholder]="placeholder" [rows]="rows" [cols]="cols"></textarea> -->
+<textarea 
+  class="form-control" 
+  [ngClass]="data[0].Size"
+  [rows]="data[0].row"
+  [cols]="data[0].col"
+  [placeholder]="data[0].plchldr"
+  [ngStyle]="{
+    'font-size': data[0].fntSz + 'px',
+    'font-weight': data[0].fntWt,
+    'font-style': data[0].fntStl,
+    'font-family': data[0].fntFam
+  }">
+</textarea>
